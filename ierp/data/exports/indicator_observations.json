@@ -1,0 +1,6266 @@
+[
+  {
+    "id": 1,
+    "indicator_id": 1,
+    "obs_date": "2000-12-31",
+    "value": 4.56720186018067,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 2,
+    "indicator_id": 1,
+    "obs_date": "2001-12-31",
+    "value": 2.02994447591409,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 3,
+    "indicator_id": 1,
+    "obs_date": "2002-12-31",
+    "value": 2.31891535273219,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 4,
+    "indicator_id": 1,
+    "obs_date": "2003-12-31",
+    "value": 3.07416318395298,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 5,
+    "indicator_id": 1,
+    "obs_date": "2004-12-31",
+    "value": 4.49537859755034,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 6,
+    "indicator_id": 1,
+    "obs_date": "2005-12-31",
+    "value": 4.0591513939052,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 7,
+    "indicator_id": 1,
+    "obs_date": "2006-12-31",
+    "value": 4.48913510541212,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 8,
+    "indicator_id": 1,
+    "obs_date": "2007-12-31",
+    "value": 4.43123376835284,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 9,
+    "indicator_id": 1,
+    "obs_date": "2008-12-31",
+    "value": 2.09160448064915,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 10,
+    "indicator_id": 1,
+    "obs_date": "2009-12-31",
+    "value": -1.33303814192512,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 11,
+    "indicator_id": 1,
+    "obs_date": "2010-12-31",
+    "value": 4.52085213873801,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 12,
+    "indicator_id": 1,
+    "obs_date": "2011-12-31",
+    "value": 3.31431839310659,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 13,
+    "indicator_id": 1,
+    "obs_date": "2012-12-31",
+    "value": 2.74743359443481,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 14,
+    "indicator_id": 1,
+    "obs_date": "2013-12-31",
+    "value": 2.88974765617328,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 15,
+    "indicator_id": 1,
+    "obs_date": "2014-12-31",
+    "value": 3.16849193058364,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 16,
+    "indicator_id": 1,
+    "obs_date": "2015-12-31",
+    "value": 3.12721325699906,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 17,
+    "indicator_id": 1,
+    "obs_date": "2016-12-31",
+    "value": 2.78974074234588,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 18,
+    "indicator_id": 1,
+    "obs_date": "2017-12-31",
+    "value": 3.44658623167963,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 19,
+    "indicator_id": 1,
+    "obs_date": "2018-12-31",
+    "value": 3.28663086462807,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 20,
+    "indicator_id": 1,
+    "obs_date": "2019-12-31",
+    "value": 2.680308747553,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 21,
+    "indicator_id": 1,
+    "obs_date": "2020-12-31",
+    "value": -2.8862118545708,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 22,
+    "indicator_id": 1,
+    "obs_date": "2021-12-31",
+    "value": 6.48508887596732,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 23,
+    "indicator_id": 1,
+    "obs_date": "2022-12-31",
+    "value": 3.44001097265658,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 24,
+    "indicator_id": 1,
+    "obs_date": "2023-12-31",
+    "value": 2.85938493335971,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 25,
+    "indicator_id": 1,
+    "obs_date": "2024-12-31",
+    "value": 2.90001340156711,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 26,
+    "indicator_id": 1,
+    "obs_date": "2025-12-31",
+    "value": 2.92127318539153,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 27,
+    "indicator_id": 2,
+    "obs_date": "2000-12-31",
+    "value": 5512.56177163867,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 28,
+    "indicator_id": 2,
+    "obs_date": "2001-12-31",
+    "value": 5404.20269822848,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 29,
+    "indicator_id": 2,
+    "obs_date": "2002-12-31",
+    "value": 5539.32465002692,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 30,
+    "indicator_id": 2,
+    "obs_date": "2003-12-31",
+    "value": 6129.8663827398,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 31,
+    "indicator_id": 2,
+    "obs_date": "2004-12-31",
+    "value": 6818.00375324835,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 32,
+    "indicator_id": 2,
+    "obs_date": "2005-12-31",
+    "value": 7290.5661453297,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 33,
+    "indicator_id": 2,
+    "obs_date": "2006-12-31",
+    "value": 7803.194672226,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 34,
+    "indicator_id": 2,
+    "obs_date": "2007-12-31",
+    "value": 8685.33108680793,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 35,
+    "indicator_id": 2,
+    "obs_date": "2008-12-31",
+    "value": 9425.73781604822,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 36,
+    "indicator_id": 2,
+    "obs_date": "2009-12-31",
+    "value": 8827.04322994898,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 37,
+    "indicator_id": 2,
+    "obs_date": "2010-12-31",
+    "value": 9555.06543969497,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 38,
+    "indicator_id": 2,
+    "obs_date": "2011-12-31",
+    "value": 10496.9310026996,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 39,
+    "indicator_id": 2,
+    "obs_date": "2012-12-31",
+    "value": 10597.8460782595,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 40,
+    "indicator_id": 2,
+    "obs_date": "2013-12-31",
+    "value": 10759.3457336689,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 41,
+    "indicator_id": 2,
+    "obs_date": "2014-12-31",
+    "value": 10912.2447775638,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 42,
+    "indicator_id": 2,
+    "obs_date": "2015-12-31",
+    "value": 10191.9752512663,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 43,
+    "indicator_id": 2,
+    "obs_date": "2016-12-31",
+    "value": 10239.4656645738,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 44,
+    "indicator_id": 2,
+    "obs_date": "2017-12-31",
+    "value": 10784.3950896297,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 45,
+    "indicator_id": 2,
+    "obs_date": "2018-12-31",
+    "value": 11344.728168656,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 46,
+    "indicator_id": 2,
+    "obs_date": "2019-12-31",
+    "value": 11417.5958587724,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 47,
+    "indicator_id": 2,
+    "obs_date": "2020-12-31",
+    "value": 10999.4917581781,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 48,
+    "indicator_id": 2,
+    "obs_date": "2021-12-31",
+    "value": 12472.9074157191,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 49,
+    "indicator_id": 2,
+    "obs_date": "2022-12-31",
+    "value": 12876.2377124072,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 50,
+    "indicator_id": 2,
+    "obs_date": "2023-12-31",
+    "value": 13313.8575826001,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 51,
+    "indicator_id": 2,
+    "obs_date": "2024-12-31",
+    "value": 13717.0909956338,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 52,
+    "indicator_id": 2,
+    "obs_date": "2025-12-31",
+    "value": 14405.8484595528,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 53,
+    "indicator_id": 3,
+    "obs_date": "2000-12-31",
+    "value": 3.43351657103988,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 54,
+    "indicator_id": 3,
+    "obs_date": "2001-12-31",
+    "value": 3.83657262052543,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 55,
+    "indicator_id": 3,
+    "obs_date": "2002-12-31",
+    "value": 2.90799688587762,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 56,
+    "indicator_id": 3,
+    "obs_date": "2003-12-31",
+    "value": 3.02504526252236,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 57,
+    "indicator_id": 3,
+    "obs_date": "2004-12-31",
+    "value": 3.51799903099595,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 58,
+    "indicator_id": 3,
+    "obs_date": "2005-12-31",
+    "value": 4.10725070715931,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 59,
+    "indicator_id": 3,
+    "obs_date": "2006-12-31",
+    "value": 4.26717463390264,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 60,
+    "indicator_id": 3,
+    "obs_date": "2007-12-31",
+    "value": 4.81023704342911,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 61,
+    "indicator_id": 3,
+    "obs_date": "2008-12-31",
+    "value": 8.94995335353387,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 62,
+    "indicator_id": 3,
+    "obs_date": "2009-12-31",
+    "value": 2.86044855902674,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 63,
+    "indicator_id": 3,
+    "obs_date": "2010-12-31",
+    "value": 3.32634463368642,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 64,
+    "indicator_id": 3,
+    "obs_date": "2011-12-31",
+    "value": 4.80063594169405,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 65,
+    "indicator_id": 3,
+    "obs_date": "2012-12-31",
+    "value": 3.72532666110646,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 66,
+    "indicator_id": 3,
+    "obs_date": "2013-12-31",
+    "value": 2.61343402233815,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 67,
+    "indicator_id": 3,
+    "obs_date": "2014-12-31",
+    "value": 2.39371597209796,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 68,
+    "indicator_id": 3,
+    "obs_date": "2015-12-31",
+    "value": 1.43702380935654,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 69,
+    "indicator_id": 3,
+    "obs_date": "2016-12-31",
+    "value": 1.59691227583204,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 70,
+    "indicator_id": 3,
+    "obs_date": "2017-12-31",
+    "value": 2.25427651934812,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 71,
+    "indicator_id": 3,
+    "obs_date": "2018-12-31",
+    "value": 2.4508342253648,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 72,
+    "indicator_id": 3,
+    "obs_date": "2019-12-31",
+    "value": 2.21677593359908,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 73,
+    "indicator_id": 3,
+    "obs_date": "2020-12-31",
+    "value": 1.91983527270792,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 74,
+    "indicator_id": 3,
+    "obs_date": "2021-12-31",
+    "value": 3.4676759410803,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 75,
+    "indicator_id": 3,
+    "obs_date": "2022-12-31",
+    "value": 8.00279982052121,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 76,
+    "indicator_id": 3,
+    "obs_date": "2023-12-31",
+    "value": 5.73316283034957,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 77,
+    "indicator_id": 3,
+    "obs_date": "2024-12-31",
+    "value": 3.01447576977999,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 78,
+    "indicator_id": 3,
+    "obs_date": "2025-12-31",
+    "value": 3.04141321556539,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 79,
+    "indicator_id": 4,
+    "obs_date": "2000-12-31",
+    "value": 6.11136985422602,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 80,
+    "indicator_id": 4,
+    "obs_date": "2001-12-31",
+    "value": 6.18991573511442,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 81,
+    "indicator_id": 4,
+    "obs_date": "2002-12-31",
+    "value": 6.41192315850576,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 82,
+    "indicator_id": 4,
+    "obs_date": "2003-12-31",
+    "value": 6.48402694619241,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 83,
+    "indicator_id": 4,
+    "obs_date": "2004-12-31",
+    "value": 6.32979745144597,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 84,
+    "indicator_id": 4,
+    "obs_date": "2005-12-31",
+    "value": 6.22399179620437,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 85,
+    "indicator_id": 4,
+    "obs_date": "2006-12-31",
+    "value": 5.97382359730159,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 86,
+    "indicator_id": 4,
+    "obs_date": "2007-12-31",
+    "value": 5.77491185936386,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 87,
+    "indicator_id": 4,
+    "obs_date": "2008-12-31",
+    "value": 5.82419029603435,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 88,
+    "indicator_id": 4,
+    "obs_date": "2009-12-31",
+    "value": 6.40956451671123,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 89,
+    "indicator_id": 4,
+    "obs_date": "2010-12-31",
+    "value": 6.28118787402204,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 90,
+    "indicator_id": 4,
+    "obs_date": "2011-12-31",
+    "value": 6.14906482504464,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 91,
+    "indicator_id": 4,
+    "obs_date": "2012-12-31",
+    "value": 6.15209851207895,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 92,
+    "indicator_id": 4,
+    "obs_date": "2013-12-31",
+    "value": 6.09934489950025,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 93,
+    "indicator_id": 4,
+    "obs_date": "2014-12-31",
+    "value": 5.9574710533091,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 94,
+    "indicator_id": 4,
+    "obs_date": "2015-12-31",
+    "value": 5.9985085966435,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 95,
+    "indicator_id": 4,
+    "obs_date": "2016-12-31",
+    "value": 5.97088327776689,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 96,
+    "indicator_id": 4,
+    "obs_date": "2017-12-31",
+    "value": 5.89802388961045,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 97,
+    "indicator_id": 4,
+    "obs_date": "2018-12-31",
+    "value": 5.7595415280045,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 98,
+    "indicator_id": 4,
+    "obs_date": "2019-12-31",
+    "value": 5.58847960382446,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 99,
+    "indicator_id": 4,
+    "obs_date": "2020-12-31",
+    "value": 6.58768935720693,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 100,
+    "indicator_id": 4,
+    "obs_date": "2021-12-31",
+    "value": 6.04556088000376,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 101,
+    "indicator_id": 4,
+    "obs_date": "2022-12-31",
+    "value": 5.23462796913747,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 102,
+    "indicator_id": 4,
+    "obs_date": "2023-12-31",
+    "value": 4.84991713588619,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 103,
+    "indicator_id": 4,
+    "obs_date": "2024-12-31",
+    "value": 4.80627976615483,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 104,
+    "indicator_id": 4,
+    "obs_date": "2025-12-31",
+    "value": 4.7913330740211,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 105,
+    "indicator_id": 6,
+    "obs_date": "2000-12-31",
+    "value": 0.030378164506967,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 106,
+    "indicator_id": 6,
+    "obs_date": "2001-12-31",
+    "value": -0.037180277741097,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 107,
+    "indicator_id": 6,
+    "obs_date": "2002-12-31",
+    "value": 0.172435382304919,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 108,
+    "indicator_id": 6,
+    "obs_date": "2003-12-31",
+    "value": 0.15703062863556,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 109,
+    "indicator_id": 6,
+    "obs_date": "2004-12-31",
+    "value": 0.228535827227489,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 110,
+    "indicator_id": 6,
+    "obs_date": "2005-12-31",
+    "value": 0.295126811924259,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 111,
+    "indicator_id": 6,
+    "obs_date": "2006-12-31",
+    "value": 0.496204293981883,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 112,
+    "indicator_id": 6,
+    "obs_date": "2007-12-31",
+    "value": 0.668762094667809,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 113,
+    "indicator_id": 6,
+    "obs_date": "2008-12-31",
+    "value": 0.548341956688592,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 114,
+    "indicator_id": 6,
+    "obs_date": "2009-12-31",
+    "value": 0.640777866843329,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 115,
+    "indicator_id": 6,
+    "obs_date": "2010-12-31",
+    "value": 0.77768241481197,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 116,
+    "indicator_id": 6,
+    "obs_date": "2011-12-31",
+    "value": 0.838568361558806,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 117,
+    "indicator_id": 6,
+    "obs_date": "2012-12-31",
+    "value": 0.908276800755768,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 118,
+    "indicator_id": 6,
+    "obs_date": "2013-12-31",
+    "value": 0.949488919525944,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 119,
+    "indicator_id": 6,
+    "obs_date": "2014-12-31",
+    "value": 0.878205322896765,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 120,
+    "indicator_id": 6,
+    "obs_date": "2015-12-31",
+    "value": 0.753379769580054,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 121,
+    "indicator_id": 6,
+    "obs_date": "2016-12-31",
+    "value": 0.736841885044132,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 122,
+    "indicator_id": 6,
+    "obs_date": "2017-12-31",
+    "value": 0.746715305972966,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 123,
+    "indicator_id": 6,
+    "obs_date": "2018-12-31",
+    "value": 0.673916679018728,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 124,
+    "indicator_id": 6,
+    "obs_date": "2019-12-31",
+    "value": 0.543354885071018,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 125,
+    "indicator_id": 6,
+    "obs_date": "2020-12-31",
+    "value": 0.64814386774227,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 126,
+    "indicator_id": 6,
+    "obs_date": "2021-12-31",
+    "value": 0.931738519750095,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 127,
+    "indicator_id": 6,
+    "obs_date": "2022-12-31",
+    "value": 0.770660164420761,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 128,
+    "indicator_id": 6,
+    "obs_date": "2023-12-31",
+    "value": 0.77386104560793,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 129,
+    "indicator_id": 6,
+    "obs_date": "2024-12-31",
+    "value": 0.96565177915447,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 130,
+    "indicator_id": 6,
+    "obs_date": "2025-12-31",
+    "value": 0.98155677240899,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 131,
+    "indicator_id": 8,
+    "obs_date": "2000-12-31",
+    "value": 24.6981047767045,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 132,
+    "indicator_id": 8,
+    "obs_date": "2001-12-31",
+    "value": 23.8905553735713,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 133,
+    "indicator_id": 8,
+    "obs_date": "2002-12-31",
+    "value": 23.2538634341458,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 134,
+    "indicator_id": 8,
+    "obs_date": "2003-12-31",
+    "value": 23.4272164242693,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 135,
+    "indicator_id": 8,
+    "obs_date": "2004-12-31",
+    "value": 24.0949312925986,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 136,
+    "indicator_id": 8,
+    "obs_date": "2005-12-31",
+    "value": 24.4593884198792,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 137,
+    "indicator_id": 8,
+    "obs_date": "2006-12-31",
+    "value": 25.0071717327577,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 138,
+    "indicator_id": 8,
+    "obs_date": "2007-12-31",
+    "value": 25.4662270948936,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 139,
+    "indicator_id": 8,
+    "obs_date": "2008-12-31",
+    "value": 25.4602081837739,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 140,
+    "indicator_id": 8,
+    "obs_date": "2009-12-31",
+    "value": 23.423493191284,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 141,
+    "indicator_id": 8,
+    "obs_date": "2010-12-31",
+    "value": 24.6267715827383,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 142,
+    "indicator_id": 8,
+    "obs_date": "2011-12-31",
+    "value": 25.3495427594254,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 143,
+    "indicator_id": 8,
+    "obs_date": "2012-12-31",
+    "value": 25.4871607487971,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 144,
+    "indicator_id": 8,
+    "obs_date": "2013-12-31",
+    "value": 25.5970375883503,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 145,
+    "indicator_id": 8,
+    "obs_date": "2014-12-31",
+    "value": 25.8794720491123,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 146,
+    "indicator_id": 8,
+    "obs_date": "2015-12-31",
+    "value": 25.9245408633197,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 147,
+    "indicator_id": 8,
+    "obs_date": "2016-12-31",
+    "value": 25.66630536978,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 148,
+    "indicator_id": 8,
+    "obs_date": "2017-12-31",
+    "value": 26.1215186983744,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 149,
+    "indicator_id": 8,
+    "obs_date": "2018-12-31",
+    "value": 26.6618995256248,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 150,
+    "indicator_id": 8,
+    "obs_date": "2019-12-31",
+    "value": 26.5641173360643,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 151,
+    "indicator_id": 8,
+    "obs_date": "2020-12-31",
+    "value": 26.4574260762578,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 152,
+    "indicator_id": 8,
+    "obs_date": "2021-12-31",
+    "value": 27.2373053893195,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 153,
+    "indicator_id": 8,
+    "obs_date": "2022-12-31",
+    "value": 27.4739393514853,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 154,
+    "indicator_id": 8,
+    "obs_date": "2023-12-31",
+    "value": 26.6577465889383,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 155,
+    "indicator_id": 8,
+    "obs_date": "2024-12-31",
+    "value": 26.2876909759521,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 156,
+    "indicator_id": 11,
+    "obs_date": "2000-12-31",
+    "value": 4.9200677470169,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 157,
+    "indicator_id": 11,
+    "obs_date": "2001-12-31",
+    "value": 3.64346644721492,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 158,
+    "indicator_id": 11,
+    "obs_date": "2002-12-31",
+    "value": 4.49947539085764,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 159,
+    "indicator_id": 11,
+    "obs_date": "2003-12-31",
+    "value": 4.78036912167654,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 160,
+    "indicator_id": 11,
+    "obs_date": "2004-12-31",
+    "value": 5.03087394501685,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 161,
+    "indicator_id": 11,
+    "obs_date": "2005-12-31",
+    "value": 5.69257130383384,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 162,
+    "indicator_id": 11,
+    "obs_date": "2006-12-31",
+    "value": 5.50095178520348,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 163,
+    "indicator_id": 11,
+    "obs_date": "2007-12-31",
+    "value": 6.34502222667214,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 164,
+    "indicator_id": 11,
+    "obs_date": "2008-12-31",
+    "value": 6.01370360009123,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 165,
+    "indicator_id": 11,
+    "obs_date": "2009-12-31",
+    "value": 4.62887118256153,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 166,
+    "indicator_id": 11,
+    "obs_date": "2010-12-31",
+    "value": 6.22385418062366,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 167,
+    "indicator_id": 11,
+    "obs_date": "2011-12-31",
+    "value": 6.16978420771008,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 168,
+    "indicator_id": 11,
+    "obs_date": "2012-12-31",
+    "value": 6.03005065305615,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 169,
+    "indicator_id": 11,
+    "obs_date": "2013-12-31",
+    "value": 5.5572636889101,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 170,
+    "indicator_id": 11,
+    "obs_date": "2014-12-31",
+    "value": 5.006668425755,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 171,
+    "indicator_id": 11,
+    "obs_date": "2015-12-31",
+    "value": 4.87632230022123,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 172,
+    "indicator_id": 11,
+    "obs_date": "2016-12-31",
+    "value": 5.03306918280177,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 173,
+    "indicator_id": 11,
+    "obs_date": "2017-12-31",
+    "value": 5.06978590134916,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 174,
+    "indicator_id": 11,
+    "obs_date": "2018-12-31",
+    "value": 5.17429153955024,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 175,
+    "indicator_id": 11,
+    "obs_date": "2019-12-31",
+    "value": 5.01928768046282,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 176,
+    "indicator_id": 11,
+    "obs_date": "2020-12-31",
+    "value": -2.06551182934165,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 177,
+    "indicator_id": 11,
+    "obs_date": "2021-12-31",
+    "value": 3.70288562827751,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 178,
+    "indicator_id": 11,
+    "obs_date": "2022-12-31",
+    "value": 5.30719722664799,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 179,
+    "indicator_id": 11,
+    "obs_date": "2023-12-31",
+    "value": 5.04883117855516,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 180,
+    "indicator_id": 11,
+    "obs_date": "2024-12-31",
+    "value": 5.03257477088519,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 181,
+    "indicator_id": 11,
+    "obs_date": "2025-12-31",
+    "value": 5.10808904438025,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:24+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 182,
+    "indicator_id": 12,
+    "obs_date": "2000-12-31",
+    "value": 763.711124950924,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 183,
+    "indicator_id": 12,
+    "obs_date": "2001-12-31",
+    "value": 732.307093405708,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 184,
+    "indicator_id": 12,
+    "obs_date": "2002-12-31",
+    "value": 881.002913569131,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 185,
+    "indicator_id": 12,
+    "obs_date": "2003-12-31",
+    "value": 1043.2105838671,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 186,
+    "indicator_id": 12,
+    "obs_date": "2004-12-31",
+    "value": 1126.84004447173,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 187,
+    "indicator_id": 12,
+    "obs_date": "2005-12-31",
+    "value": 1238.21447629488,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 188,
+    "indicator_id": 12,
+    "obs_date": "2006-12-31",
+    "value": 1558.31562847163,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 189,
+    "indicator_id": 12,
+    "obs_date": "2007-12-31",
+    "value": 1823.21976255073,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 190,
+    "indicator_id": 12,
+    "obs_date": "2008-12-31",
+    "value": 2124.55483920618,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 191,
+    "indicator_id": 12,
+    "obs_date": "2009-12-31",
+    "value": 2218.48541852977,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 192,
+    "indicator_id": 12,
+    "obs_date": "2010-12-31",
+    "value": 3065.68348377765,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 193,
+    "indicator_id": 12,
+    "obs_date": "2011-12-31",
+    "value": 3579.46442466152,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 194,
+    "indicator_id": 12,
+    "obs_date": "2012-12-31",
+    "value": 3632.27254030331,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 195,
+    "indicator_id": 12,
+    "obs_date": "2013-12-31",
+    "value": 3566.60284506078,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 196,
+    "indicator_id": 12,
+    "obs_date": "2014-12-31",
+    "value": 3441.06808464008,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 197,
+    "indicator_id": 12,
+    "obs_date": "2015-12-31",
+    "value": 3288.22269725538,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 198,
+    "indicator_id": 12,
+    "obs_date": "2016-12-31",
+    "value": 3521.46943457574,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 199,
+    "indicator_id": 12,
+    "obs_date": "2017-12-31",
+    "value": 3798.88326174526,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 200,
+    "indicator_id": 12,
+    "obs_date": "2018-12-31",
+    "value": 3860.95353090726,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 201,
+    "indicator_id": 12,
+    "obs_date": "2019-12-31",
+    "value": 4106.94856160358,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 202,
+    "indicator_id": 12,
+    "obs_date": "2020-12-31",
+    "value": 3853.70288774146,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 203,
+    "indicator_id": 12,
+    "obs_date": "2021-12-31",
+    "value": 4287.17313995098,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 204,
+    "indicator_id": 12,
+    "obs_date": "2022-12-31",
+    "value": 4730.83484836107,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 205,
+    "indicator_id": 12,
+    "obs_date": "2023-12-31",
+    "value": 4876.2992959843,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 206,
+    "indicator_id": 12,
+    "obs_date": "2024-12-31",
+    "value": 4925.43644992666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 207,
+    "indicator_id": 12,
+    "obs_date": "2025-12-31",
+    "value": 5059.62596411213,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 208,
+    "indicator_id": 13,
+    "obs_date": "2000-12-31",
+    "value": 3.68862037056681,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 209,
+    "indicator_id": 13,
+    "obs_date": "2001-12-31",
+    "value": 11.5001160550887,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 210,
+    "indicator_id": 13,
+    "obs_date": "2002-12-31",
+    "value": 11.9001200338413,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 211,
+    "indicator_id": 13,
+    "obs_date": "2003-12-31",
+    "value": 6.75731256333564,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 212,
+    "indicator_id": 13,
+    "obs_date": "2004-12-31",
+    "value": 6.06406189133647,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 213,
+    "indicator_id": 13,
+    "obs_date": "2005-12-31",
+    "value": 10.4532001873347,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 214,
+    "indicator_id": 13,
+    "obs_date": "2006-12-31",
+    "value": 13.1086709853459,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 215,
+    "indicator_id": 13,
+    "obs_date": "2007-12-31",
+    "value": 6.40656087966004,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 216,
+    "indicator_id": 13,
+    "obs_date": "2008-12-31",
+    "value": 10.2266663272482,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 217,
+    "indicator_id": 13,
+    "obs_date": "2009-12-31",
+    "value": 4.38641311792073,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 218,
+    "indicator_id": 13,
+    "obs_date": "2010-12-31",
+    "value": 5.13420639015885,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 219,
+    "indicator_id": 13,
+    "obs_date": "2011-12-31",
+    "value": 5.35604849112582,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 220,
+    "indicator_id": 13,
+    "obs_date": "2012-12-31",
+    "value": 4.2795142691943,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 221,
+    "indicator_id": 13,
+    "obs_date": "2013-12-31",
+    "value": 6.41249457900391,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 222,
+    "indicator_id": 13,
+    "obs_date": "2014-12-31",
+    "value": 6.39492882396559,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 223,
+    "indicator_id": 13,
+    "obs_date": "2015-12-31",
+    "value": 6.36312061196646,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 224,
+    "indicator_id": 13,
+    "obs_date": "2016-12-31",
+    "value": 3.52580452815451,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 225,
+    "indicator_id": 13,
+    "obs_date": "2017-12-31",
+    "value": 3.80879857691948,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 226,
+    "indicator_id": 13,
+    "obs_date": "2018-12-31",
+    "value": 3.19834755924996,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 227,
+    "indicator_id": 13,
+    "obs_date": "2019-12-31",
+    "value": 3.0305846094166,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 228,
+    "indicator_id": 13,
+    "obs_date": "2020-12-31",
+    "value": 1.91983527270792,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 229,
+    "indicator_id": 13,
+    "obs_date": "2021-12-31",
+    "value": 1.56007882983334,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 230,
+    "indicator_id": 13,
+    "obs_date": "2022-12-31",
+    "value": 4.20946463714784,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 231,
+    "indicator_id": 13,
+    "obs_date": "2023-12-31",
+    "value": 3.66938654859761,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 232,
+    "indicator_id": 13,
+    "obs_date": "2024-12-31",
+    "value": 2.18151273615188,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 233,
+    "indicator_id": 13,
+    "obs_date": "2025-12-31",
+    "value": 1.91333443295079,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 234,
+    "indicator_id": 14,
+    "obs_date": "2000-12-31",
+    "value": 6.077,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 235,
+    "indicator_id": 14,
+    "obs_date": "2001-12-31",
+    "value": 6.082,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 236,
+    "indicator_id": 14,
+    "obs_date": "2002-12-31",
+    "value": 6.604,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 237,
+    "indicator_id": 14,
+    "obs_date": "2003-12-31",
+    "value": 6.657,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 238,
+    "indicator_id": 14,
+    "obs_date": "2004-12-31",
+    "value": 7.303,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 239,
+    "indicator_id": 14,
+    "obs_date": "2005-12-31",
+    "value": 7.945,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 240,
+    "indicator_id": 14,
+    "obs_date": "2006-12-31",
+    "value": 7.551,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 241,
+    "indicator_id": 14,
+    "obs_date": "2007-12-31",
+    "value": 8.06,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 242,
+    "indicator_id": 14,
+    "obs_date": "2008-12-31",
+    "value": 7.208,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 243,
+    "indicator_id": 14,
+    "obs_date": "2009-12-31",
+    "value": 6.106,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 244,
+    "indicator_id": 14,
+    "obs_date": "2010-12-31",
+    "value": 5.614,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 245,
+    "indicator_id": 14,
+    "obs_date": "2011-12-31",
+    "value": 5.153,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 246,
+    "indicator_id": 14,
+    "obs_date": "2012-12-31",
+    "value": 4.468,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 247,
+    "indicator_id": 14,
+    "obs_date": "2013-12-31",
+    "value": 4.336,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 248,
+    "indicator_id": 14,
+    "obs_date": "2014-12-31",
+    "value": 4.049,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 249,
+    "indicator_id": 14,
+    "obs_date": "2015-12-31",
+    "value": 4.514,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 250,
+    "indicator_id": 14,
+    "obs_date": "2016-12-31",
+    "value": 4.301,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 251,
+    "indicator_id": 14,
+    "obs_date": "2017-12-31",
+    "value": 3.783,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 252,
+    "indicator_id": 14,
+    "obs_date": "2018-12-31",
+    "value": 4.387,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 253,
+    "indicator_id": 14,
+    "obs_date": "2019-12-31",
+    "value": 3.59,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 254,
+    "indicator_id": 14,
+    "obs_date": "2020-12-31",
+    "value": 4.255,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 255,
+    "indicator_id": 14,
+    "obs_date": "2021-12-31",
+    "value": 3.827,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 256,
+    "indicator_id": 14,
+    "obs_date": "2022-12-31",
+    "value": 3.462,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 257,
+    "indicator_id": 14,
+    "obs_date": "2023-12-31",
+    "value": 3.308,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 258,
+    "indicator_id": 14,
+    "obs_date": "2024-12-31",
+    "value": 3.301,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 259,
+    "indicator_id": 14,
+    "obs_date": "2025-12-31",
+    "value": 3.237,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 260,
+    "indicator_id": 15,
+    "obs_date": "2002-12-31",
+    "value": 32.2241265309989,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 261,
+    "indicator_id": 15,
+    "obs_date": "2003-12-31",
+    "value": 29.7173962466428,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 262,
+    "indicator_id": 15,
+    "obs_date": "2008-12-31",
+    "value": 34.2250282105616,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 263,
+    "indicator_id": 15,
+    "obs_date": "2009-12-31",
+    "value": 29.997306381567,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 264,
+    "indicator_id": 16,
+    "obs_date": "2000-12-31",
+    "value": 10.5177410303677,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 265,
+    "indicator_id": 16,
+    "obs_date": "2001-12-31",
+    "value": 8.27107066539839,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 266,
+    "indicator_id": 16,
+    "obs_date": "2002-12-31",
+    "value": 6.29578000930272,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 267,
+    "indicator_id": 16,
+    "obs_date": "2003-12-31",
+    "value": 7.33881581463063,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 268,
+    "indicator_id": 16,
+    "obs_date": "2004-12-31",
+    "value": 4.6720943998287,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 269,
+    "indicator_id": 16,
+    "obs_date": "2005-12-31",
+    "value": 4.14659938713492,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 270,
+    "indicator_id": 16,
+    "obs_date": "2006-12-31",
+    "value": 5.4123058137465,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 271,
+    "indicator_id": 16,
+    "obs_date": "2007-12-31",
+    "value": 4.04218699204524,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 272,
+    "indicator_id": 16,
+    "obs_date": "2008-12-31",
+    "value": 1.05516870345029,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 273,
+    "indicator_id": 16,
+    "obs_date": "2009-12-31",
+    "value": 2.80611796855043,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 274,
+    "indicator_id": 16,
+    "obs_date": "2010-12-31",
+    "value": 1.89678799740786,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 275,
+    "indicator_id": 16,
+    "obs_date": "2011-12-31",
+    "value": 2.47469299365683,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 276,
+    "indicator_id": 16,
+    "obs_date": "2012-12-31",
+    "value": -0.394140722908962,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 277,
+    "indicator_id": 16,
+    "obs_date": "2013-12-31",
+    "value": -0.79021991656832,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 278,
+    "indicator_id": 16,
+    "obs_date": "2014-12-31",
+    "value": -0.748206391649349,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 279,
+    "indicator_id": 16,
+    "obs_date": "2015-12-31",
+    "value": 0.38271827808234,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 280,
+    "indicator_id": 16,
+    "obs_date": "2016-12-31",
+    "value": 0.756645905001065,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 281,
+    "indicator_id": 16,
+    "obs_date": "2017-12-31",
+    "value": 0.999111799760611,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 282,
+    "indicator_id": 16,
+    "obs_date": "2018-12-31",
+    "value": -1.06881596070924,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 283,
+    "indicator_id": 16,
+    "obs_date": "2019-12-31",
+    "value": -0.444721941534236,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 284,
+    "indicator_id": 16,
+    "obs_date": "2020-12-31",
+    "value": 1.69016116954186,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 285,
+    "indicator_id": 16,
+    "obs_date": "2021-12-31",
+    "value": 2.62835300316349,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 286,
+    "indicator_id": 16,
+    "obs_date": "2022-12-31",
+    "value": 3.5411531766211,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 287,
+    "indicator_id": 16,
+    "obs_date": "2023-12-31",
+    "value": 2.1566498947891,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 288,
+    "indicator_id": 16,
+    "obs_date": "2024-12-31",
+    "value": 1.80935966969913,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 289,
+    "indicator_id": 16,
+    "obs_date": "2025-12-31",
+    "value": 2.30188954645116,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.RSB.GNFS.ZS"
+  },
+  {
+    "id": 290,
+    "indicator_id": 17,
+    "obs_date": "2000-12-31",
+    "value": 4.84306452849134,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 291,
+    "indicator_id": 17,
+    "obs_date": "2001-12-31",
+    "value": 4.30104853135351,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 292,
+    "indicator_id": 17,
+    "obs_date": "2002-12-31",
+    "value": 3.99852690784087,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 293,
+    "indicator_id": 17,
+    "obs_date": "2003-12-31",
+    "value": 3.45304287667862,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 294,
+    "indicator_id": 17,
+    "obs_date": "2004-12-31",
+    "value": 0.60856132991737,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 295,
+    "indicator_id": 17,
+    "obs_date": "2005-12-31",
+    "value": 0.0970882462390686,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 296,
+    "indicator_id": 17,
+    "obs_date": "2006-12-31",
+    "value": 2.97870868013903,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 297,
+    "indicator_id": 17,
+    "obs_date": "2007-12-31",
+    "value": 2.4272641269679,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 298,
+    "indicator_id": 17,
+    "obs_date": "2008-12-31",
+    "value": 0.0246933252771075,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 299,
+    "indicator_id": 17,
+    "obs_date": "2009-12-31",
+    "value": 1.96977056223519,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 300,
+    "indicator_id": 17,
+    "obs_date": "2010-12-31",
+    "value": 0.681277286848336,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 301,
+    "indicator_id": 17,
+    "obs_date": "2011-12-31",
+    "value": 0.188703954012604,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 302,
+    "indicator_id": 17,
+    "obs_date": "2012-12-31",
+    "value": -2.66027359471414,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 303,
+    "indicator_id": 17,
+    "obs_date": "2013-12-31",
+    "value": -3.18996482895809,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 304,
+    "indicator_id": 17,
+    "obs_date": "2014-12-31",
+    "value": -3.08816907525921,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 305,
+    "indicator_id": 17,
+    "obs_date": "2015-12-31",
+    "value": -2.03504192745968,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 306,
+    "indicator_id": 17,
+    "obs_date": "2016-12-31",
+    "value": -1.81915089251384,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 307,
+    "indicator_id": 17,
+    "obs_date": "2017-12-31",
+    "value": -1.59465689989364,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 308,
+    "indicator_id": 17,
+    "obs_date": "2018-12-31",
+    "value": -2.93907291477017,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 309,
+    "indicator_id": 17,
+    "obs_date": "2019-12-31",
+    "value": -2.7056619813955,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 310,
+    "indicator_id": 17,
+    "obs_date": "2020-12-31",
+    "value": -0.418606247736126,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 311,
+    "indicator_id": 17,
+    "obs_date": "2021-12-31",
+    "value": 0.295885914526078,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 312,
+    "indicator_id": 17,
+    "obs_date": "2022-12-31",
+    "value": 1.00182875104005,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 313,
+    "indicator_id": 17,
+    "obs_date": "2023-12-31",
+    "value": -0.148899596516736,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 314,
+    "indicator_id": 17,
+    "obs_date": "2024-12-31",
+    "value": -0.614730078804115,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 315,
+    "indicator_id": 17,
+    "obs_date": "2025-12-31",
+    "value": -0.0866434374916221,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 316,
+    "indicator_id": 18,
+    "obs_date": "2000-12-31",
+    "value": 22.2456969315568,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 317,
+    "indicator_id": 18,
+    "obs_date": "2001-12-31",
+    "value": 22.539266316067,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 318,
+    "indicator_id": 18,
+    "obs_date": "2002-12-31",
+    "value": 21.4040702075173,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 319,
+    "indicator_id": 18,
+    "obs_date": "2003-12-31",
+    "value": 25.5984983869787,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 320,
+    "indicator_id": 18,
+    "obs_date": "2004-12-31",
+    "value": 24.0563663747717,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 321,
+    "indicator_id": 18,
+    "obs_date": "2005-12-31",
+    "value": 25.0814099389568,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 322,
+    "indicator_id": 18,
+    "obs_date": "2006-12-31",
+    "value": 25.4002172943548,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 323,
+    "indicator_id": 18,
+    "obs_date": "2007-12-31",
+    "value": 24.9202838487256,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 324,
+    "indicator_id": 18,
+    "obs_date": "2008-12-31",
+    "value": 27.8162445798583,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 325,
+    "indicator_id": 18,
+    "obs_date": "2009-12-31",
+    "value": 30.9851924139981,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 326,
+    "indicator_id": 18,
+    "obs_date": "2010-12-31",
+    "value": 32.8801214533558,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 327,
+    "indicator_id": 18,
+    "obs_date": "2011-12-31",
+    "value": 32.9843332593045,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 328,
+    "indicator_id": 18,
+    "obs_date": "2012-12-31",
+    "value": 35.0715936108893,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 329,
+    "indicator_id": 18,
+    "obs_date": "2013-12-31",
+    "value": 33.8313567879018,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 330,
+    "indicator_id": 18,
+    "obs_date": "2014-12-31",
+    "value": 34.6003439149803,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 331,
+    "indicator_id": 18,
+    "obs_date": "2015-12-31",
+    "value": 34.0627921803386,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 332,
+    "indicator_id": 18,
+    "obs_date": "2016-12-31",
+    "value": 33.8587393039462,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 333,
+    "indicator_id": 18,
+    "obs_date": "2017-12-31",
+    "value": 33.7105947957751,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 334,
+    "indicator_id": 18,
+    "obs_date": "2018-12-31",
+    "value": 34.5705858319707,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 335,
+    "indicator_id": 18,
+    "obs_date": "2019-12-31",
+    "value": 33.7801423773995,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 336,
+    "indicator_id": 18,
+    "obs_date": "2020-12-31",
+    "value": 32.3434120537481,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 337,
+    "indicator_id": 18,
+    "obs_date": "2021-12-31",
+    "value": 31.4488724858485,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 338,
+    "indicator_id": 18,
+    "obs_date": "2022-12-31",
+    "value": 29.7453138212259,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 339,
+    "indicator_id": 18,
+    "obs_date": "2023-12-31",
+    "value": 30.3426390629498,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 340,
+    "indicator_id": 18,
+    "obs_date": "2024-12-31",
+    "value": 31.396316156558,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 341,
+    "indicator_id": 18,
+    "obs_date": "2025-12-31",
+    "value": 30.6186915015727,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 342,
+    "indicator_id": 19,
+    "obs_date": "2000-12-31",
+    "value": 18.455,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 343,
+    "indicator_id": 19,
+    "obs_date": "2001-12-31",
+    "value": 18.5475,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 344,
+    "indicator_id": 19,
+    "obs_date": "2002-12-31",
+    "value": 18.945,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 345,
+    "indicator_id": 19,
+    "obs_date": "2003-12-31",
+    "value": 16.935,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 346,
+    "indicator_id": 19,
+    "obs_date": "2004-12-31",
+    "value": 14.1241666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 347,
+    "indicator_id": 19,
+    "obs_date": "2005-12-31",
+    "value": 14.0508333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 348,
+    "indicator_id": 19,
+    "obs_date": "2006-12-31",
+    "value": 15.9791666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 349,
+    "indicator_id": 19,
+    "obs_date": "2007-12-31",
+    "value": 13.8616666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 350,
+    "indicator_id": 19,
+    "obs_date": "2008-12-31",
+    "value": 13.5983333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 351,
+    "indicator_id": 19,
+    "obs_date": "2009-12-31",
+    "value": 14.4983333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 352,
+    "indicator_id": 19,
+    "obs_date": "2010-12-31",
+    "value": 13.2516666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 353,
+    "indicator_id": 19,
+    "obs_date": "2011-12-31",
+    "value": 12.4033333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 354,
+    "indicator_id": 19,
+    "obs_date": "2012-12-31",
+    "value": 11.795,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 355,
+    "indicator_id": 19,
+    "obs_date": "2013-12-31",
+    "value": 11.6575,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 356,
+    "indicator_id": 19,
+    "obs_date": "2014-12-31",
+    "value": 12.605,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 357,
+    "indicator_id": 19,
+    "obs_date": "2015-12-31",
+    "value": 12.6625,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 358,
+    "indicator_id": 19,
+    "obs_date": "2016-12-31",
+    "value": 11.8883333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 359,
+    "indicator_id": 19,
+    "obs_date": "2017-12-31",
+    "value": 11.0733333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 360,
+    "indicator_id": 19,
+    "obs_date": "2018-12-31",
+    "value": 10.5366666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 361,
+    "indicator_id": 19,
+    "obs_date": "2019-12-31",
+    "value": 10.3658333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 362,
+    "indicator_id": 19,
+    "obs_date": "2020-12-31",
+    "value": 9.54416666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 363,
+    "indicator_id": 19,
+    "obs_date": "2021-12-31",
+    "value": 8.9225,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 364,
+    "indicator_id": 19,
+    "obs_date": "2022-12-31",
+    "value": 8.51999999999999,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 365,
+    "indicator_id": 19,
+    "obs_date": "2023-12-31",
+    "value": 8.92666666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 366,
+    "indicator_id": 19,
+    "obs_date": "2024-12-31",
+    "value": 8.79568784927158,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 367,
+    "indicator_id": 19,
+    "obs_date": "2025-12-31",
+    "value": 8.50158323159016,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 368,
+    "indicator_id": 20,
+    "obs_date": "2000-12-31",
+    "value": 8421.775,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 369,
+    "indicator_id": 20,
+    "obs_date": "2001-12-31",
+    "value": 10260.85,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 370,
+    "indicator_id": 20,
+    "obs_date": "2002-12-31",
+    "value": 9311.19166666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 371,
+    "indicator_id": 20,
+    "obs_date": "2003-12-31",
+    "value": 8577.13333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 372,
+    "indicator_id": 20,
+    "obs_date": "2004-12-31",
+    "value": 8938.85,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 373,
+    "indicator_id": 20,
+    "obs_date": "2005-12-31",
+    "value": 9704.74166666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 374,
+    "indicator_id": 20,
+    "obs_date": "2006-12-31",
+    "value": 9159.31666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 375,
+    "indicator_id": 20,
+    "obs_date": "2007-12-31",
+    "value": 9141.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 376,
+    "indicator_id": 20,
+    "obs_date": "2008-12-31",
+    "value": 9698.9625,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 377,
+    "indicator_id": 20,
+    "obs_date": "2009-12-31",
+    "value": 10389.9375,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 378,
+    "indicator_id": 20,
+    "obs_date": "2010-12-31",
+    "value": 9090.43333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 379,
+    "indicator_id": 20,
+    "obs_date": "2011-12-31",
+    "value": 8770.43333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 380,
+    "indicator_id": 20,
+    "obs_date": "2012-12-31",
+    "value": 9386.62916666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 381,
+    "indicator_id": 20,
+    "obs_date": "2013-12-31",
+    "value": 10461.24,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 382,
+    "indicator_id": 20,
+    "obs_date": "2014-12-31",
+    "value": 11865.2112962963,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 383,
+    "indicator_id": 20,
+    "obs_date": "2015-12-31",
+    "value": 13389.4129365079,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 384,
+    "indicator_id": 20,
+    "obs_date": "2016-12-31",
+    "value": 13308.3268020541,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 385,
+    "indicator_id": 20,
+    "obs_date": "2017-12-31",
+    "value": 13380.8338788891,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 386,
+    "indicator_id": 20,
+    "obs_date": "2018-12-31",
+    "value": 14236.9387734817,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 387,
+    "indicator_id": 20,
+    "obs_date": "2019-12-31",
+    "value": 14147.6713605454,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 388,
+    "indicator_id": 20,
+    "obs_date": "2020-12-31",
+    "value": 14582.2034678177,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 389,
+    "indicator_id": 20,
+    "obs_date": "2021-12-31",
+    "value": 14308.1439011896,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 390,
+    "indicator_id": 20,
+    "obs_date": "2022-12-31",
+    "value": 14849.8539362104,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 391,
+    "indicator_id": 20,
+    "obs_date": "2023-12-31",
+    "value": 15236.8846620506,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 392,
+    "indicator_id": 20,
+    "obs_date": "2024-12-31",
+    "value": 15855.448286671,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 393,
+    "indicator_id": 20,
+    "obs_date": "2025-12-31",
+    "value": 16477.8651797835,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 394,
+    "indicator_id": 21,
+    "obs_date": "2000-12-31",
+    "value": 4.07758575997799,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 395,
+    "indicator_id": 21,
+    "obs_date": "2001-12-31",
+    "value": 0.955538337599847,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 396,
+    "indicator_id": 21,
+    "obs_date": "2002-12-31",
+    "value": 1.70044733078285,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 397,
+    "indicator_id": 21,
+    "obs_date": "2003-12-31",
+    "value": 2.79560596378604,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 398,
+    "indicator_id": 21,
+    "obs_date": "2004-12-31",
+    "value": 3.84777169267127,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 399,
+    "indicator_id": 21,
+    "obs_date": "2005-12-31",
+    "value": 3.48354993710312,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 400,
+    "indicator_id": 21,
+    "obs_date": "2006-12-31",
+    "value": 2.78453963674239,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 401,
+    "indicator_id": 21,
+    "obs_date": "2007-12-31",
+    "value": 2.0038583039496,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 402,
+    "indicator_id": 21,
+    "obs_date": "2008-12-31",
+    "value": 0.113587247501258,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 403,
+    "indicator_id": 21,
+    "obs_date": "2009-12-31",
+    "value": -2.5765002366652,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 404,
+    "indicator_id": 21,
+    "obs_date": "2010-12-31",
+    "value": 2.69519258673525,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 405,
+    "indicator_id": 21,
+    "obs_date": "2011-12-31",
+    "value": 1.56440685205419,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 406,
+    "indicator_id": 21,
+    "obs_date": "2012-12-31",
+    "value": 2.28911339009767,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 407,
+    "indicator_id": 21,
+    "obs_date": "2013-12-31",
+    "value": 2.11783009443471,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 408,
+    "indicator_id": 21,
+    "obs_date": "2014-12-31",
+    "value": 2.52381981757846,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 409,
+    "indicator_id": 21,
+    "obs_date": "2015-12-31",
+    "value": 2.94555045227337,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 410,
+    "indicator_id": 21,
+    "obs_date": "2016-12-31",
+    "value": 1.81945147909089,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 411,
+    "indicator_id": 21,
+    "obs_date": "2017-12-31",
+    "value": 2.45762230126449,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 412,
+    "indicator_id": 21,
+    "obs_date": "2018-12-31",
+    "value": 2.96650506701943,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 413,
+    "indicator_id": 21,
+    "obs_date": "2019-12-31",
+    "value": 2.58382533052225,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 414,
+    "indicator_id": 21,
+    "obs_date": "2020-12-31",
+    "value": -2.081375977796,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 415,
+    "indicator_id": 21,
+    "obs_date": "2021-12-31",
+    "value": 6.15202247867526,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 416,
+    "indicator_id": 21,
+    "obs_date": "2022-12-31",
+    "value": 2.52421385073222,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 417,
+    "indicator_id": 21,
+    "obs_date": "2023-12-31",
+    "value": 2.93436322440155,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 418,
+    "indicator_id": 21,
+    "obs_date": "2024-12-31",
+    "value": 2.79318715363841,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 419,
+    "indicator_id": 21,
+    "obs_date": "2025-12-31",
+    "value": 2.16138195623856,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  {
+    "id": 420,
+    "indicator_id": 22,
+    "obs_date": "2000-12-31",
+    "value": 36329.9702595751,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 421,
+    "indicator_id": 22,
+    "obs_date": "2001-12-31",
+    "value": 37133.6203973517,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 422,
+    "indicator_id": 22,
+    "obs_date": "2002-12-31",
+    "value": 37997.7424300242,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 423,
+    "indicator_id": 22,
+    "obs_date": "2003-12-31",
+    "value": 39490.3023903176,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 424,
+    "indicator_id": 22,
+    "obs_date": "2004-12-31",
+    "value": 41724.6411982614,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 425,
+    "indicator_id": 22,
+    "obs_date": "2005-12-31",
+    "value": 44123.3996470026,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 426,
+    "indicator_id": 22,
+    "obs_date": "2006-12-31",
+    "value": 46301.9876485519,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 427,
+    "indicator_id": 22,
+    "obs_date": "2007-12-31",
+    "value": 48050.227412195,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 428,
+    "indicator_id": 22,
+    "obs_date": "2008-12-31",
+    "value": 48570.0594269601,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 429,
+    "indicator_id": 22,
+    "obs_date": "2009-12-31",
+    "value": 47194.9500893872,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 430,
+    "indicator_id": 22,
+    "obs_date": "2010-12-31",
+    "value": 48642.6312088213,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 431,
+    "indicator_id": 22,
+    "obs_date": "2011-12-31",
+    "value": 50024.8812320773,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 432,
+    "indicator_id": 22,
+    "obs_date": "2012-12-31",
+    "value": 51708.3940614082,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 433,
+    "indicator_id": 22,
+    "obs_date": "2013-12-31",
+    "value": 53297.3862901595,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 434,
+    "indicator_id": 22,
+    "obs_date": "2014-12-31",
+    "value": 55153.3940182967,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 435,
+    "indicator_id": 22,
+    "obs_date": "2015-12-31",
+    "value": 56849.4697923159,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 436,
+    "indicator_id": 22,
+    "obs_date": "2016-12-31",
+    "value": 57976.628204291,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 437,
+    "indicator_id": 22,
+    "obs_date": "2017-12-31",
+    "value": 60047.7190728307,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 438,
+    "indicator_id": 22,
+    "obs_date": "2018-12-31",
+    "value": 62875.6661382728,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 439,
+    "indicator_id": 22,
+    "obs_date": "2019-12-31",
+    "value": 65227.9565911038,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 440,
+    "indicator_id": 22,
+    "obs_date": "2020-12-31",
+    "value": 64465.2971415748,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 441,
+    "indicator_id": 22,
+    "obs_date": "2021-12-31",
+    "value": 71441.2319805947,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 442,
+    "indicator_id": 22,
+    "obs_date": "2022-12-31",
+    "value": 78008.6895811877,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 443,
+    "indicator_id": 22,
+    "obs_date": "2023-12-31",
+    "value": 82586.7847707894,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 444,
+    "indicator_id": 22,
+    "obs_date": "2024-12-31",
+    "value": 86169.6641581917,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 445,
+    "indicator_id": 22,
+    "obs_date": "2025-12-31",
+    "value": 90026.5163005744,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:25+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.CD"
+  },
+  {
+    "id": 446,
+    "indicator_id": 23,
+    "obs_date": "2000-12-31",
+    "value": 3.37685727149929,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 447,
+    "indicator_id": 23,
+    "obs_date": "2001-12-31",
+    "value": 2.82617111885407,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 448,
+    "indicator_id": 23,
+    "obs_date": "2002-12-31",
+    "value": 1.58603162650601,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 449,
+    "indicator_id": 23,
+    "obs_date": "2003-12-31",
+    "value": 2.27009497336114,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 450,
+    "indicator_id": 23,
+    "obs_date": "2004-12-31",
+    "value": 2.67723669309171,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 451,
+    "indicator_id": 23,
+    "obs_date": "2005-12-31",
+    "value": 3.3927468454955,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 452,
+    "indicator_id": 23,
+    "obs_date": "2006-12-31",
+    "value": 3.22594410070404,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 453,
+    "indicator_id": 23,
+    "obs_date": "2007-12-31",
+    "value": 2.85267248150138,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 454,
+    "indicator_id": 23,
+    "obs_date": "2008-12-31",
+    "value": 3.83910029665099,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 455,
+    "indicator_id": 23,
+    "obs_date": "2009-12-31",
+    "value": -0.355546266299747,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 456,
+    "indicator_id": 23,
+    "obs_date": "2010-12-31",
+    "value": 1.6400434423899,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 457,
+    "indicator_id": 23,
+    "obs_date": "2011-12-31",
+    "value": 3.156841568622,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 458,
+    "indicator_id": 23,
+    "obs_date": "2012-12-31",
+    "value": 2.06933726526066,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 459,
+    "indicator_id": 23,
+    "obs_date": "2013-12-31",
+    "value": 1.46483265562716,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 460,
+    "indicator_id": 23,
+    "obs_date": "2014-12-31",
+    "value": 1.62222297740817,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 461,
+    "indicator_id": 23,
+    "obs_date": "2015-12-31",
+    "value": 0.11862713555245,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 462,
+    "indicator_id": 23,
+    "obs_date": "2016-12-31",
+    "value": 1.26158320570535,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 463,
+    "indicator_id": 23,
+    "obs_date": "2017-12-31",
+    "value": 2.13011000365961,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 464,
+    "indicator_id": 23,
+    "obs_date": "2018-12-31",
+    "value": 2.44258329692816,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 465,
+    "indicator_id": 23,
+    "obs_date": "2019-12-31",
+    "value": 1.8122100752602,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 466,
+    "indicator_id": 23,
+    "obs_date": "2020-12-31",
+    "value": 1.23358439630629,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 467,
+    "indicator_id": 23,
+    "obs_date": "2021-12-31",
+    "value": 4.69785886363742,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 468,
+    "indicator_id": 23,
+    "obs_date": "2022-12-31",
+    "value": 8.00279982052121,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 469,
+    "indicator_id": 23,
+    "obs_date": "2023-12-31",
+    "value": 4.11633838374487,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 470,
+    "indicator_id": 23,
+    "obs_date": "2024-12-31",
+    "value": 2.94952520485207,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG"
+  },
+  {
+    "id": 471,
+    "indicator_id": 24,
+    "obs_date": "2000-12-31",
+    "value": 3.992,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 472,
+    "indicator_id": 24,
+    "obs_date": "2001-12-31",
+    "value": 4.731,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 473,
+    "indicator_id": 24,
+    "obs_date": "2002-12-31",
+    "value": 5.783,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 474,
+    "indicator_id": 24,
+    "obs_date": "2003-12-31",
+    "value": 5.989,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 475,
+    "indicator_id": 24,
+    "obs_date": "2004-12-31",
+    "value": 5.529,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 476,
+    "indicator_id": 24,
+    "obs_date": "2005-12-31",
+    "value": 5.084,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 477,
+    "indicator_id": 24,
+    "obs_date": "2006-12-31",
+    "value": 4.623,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 478,
+    "indicator_id": 24,
+    "obs_date": "2007-12-31",
+    "value": 4.622,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 479,
+    "indicator_id": 24,
+    "obs_date": "2008-12-31",
+    "value": 5.784,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 480,
+    "indicator_id": 24,
+    "obs_date": "2009-12-31",
+    "value": 9.254,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 481,
+    "indicator_id": 24,
+    "obs_date": "2010-12-31",
+    "value": 9.633,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 482,
+    "indicator_id": 24,
+    "obs_date": "2011-12-31",
+    "value": 8.949,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 483,
+    "indicator_id": 24,
+    "obs_date": "2012-12-31",
+    "value": 8.069,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 484,
+    "indicator_id": 24,
+    "obs_date": "2013-12-31",
+    "value": 7.375,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 485,
+    "indicator_id": 24,
+    "obs_date": "2014-12-31",
+    "value": 6.168,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 486,
+    "indicator_id": 24,
+    "obs_date": "2015-12-31",
+    "value": 5.28,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 487,
+    "indicator_id": 24,
+    "obs_date": "2016-12-31",
+    "value": 4.869,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 488,
+    "indicator_id": 24,
+    "obs_date": "2017-12-31",
+    "value": 4.355,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 489,
+    "indicator_id": 24,
+    "obs_date": "2018-12-31",
+    "value": 3.896,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 490,
+    "indicator_id": 24,
+    "obs_date": "2019-12-31",
+    "value": 3.669,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 491,
+    "indicator_id": 24,
+    "obs_date": "2020-12-31",
+    "value": 8.055,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 492,
+    "indicator_id": 24,
+    "obs_date": "2021-12-31",
+    "value": 5.349,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 493,
+    "indicator_id": 24,
+    "obs_date": "2022-12-31",
+    "value": 3.65,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 494,
+    "indicator_id": 24,
+    "obs_date": "2023-12-31",
+    "value": 3.638,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 495,
+    "indicator_id": 24,
+    "obs_date": "2024-12-31",
+    "value": 4.022,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 496,
+    "indicator_id": 24,
+    "obs_date": "2025-12-31",
+    "value": 4.198,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS"
+  },
+  {
+    "id": 497,
+    "indicator_id": 25,
+    "obs_date": "2000-12-31",
+    "value": 33.2676418736523,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 498,
+    "indicator_id": 25,
+    "obs_date": "2001-12-31",
+    "value": 52.6289015925168,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 499,
+    "indicator_id": 25,
+    "obs_date": "2002-12-31",
+    "value": 54.0472378898626,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 500,
+    "indicator_id": 25,
+    "obs_date": "2003-12-31",
+    "value": 56.4292429155629,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 501,
+    "indicator_id": 25,
+    "obs_date": "2004-12-31",
+    "value": 56.8322960522202,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 502,
+    "indicator_id": 25,
+    "obs_date": "2005-12-31",
+    "value": 56.6929850051349,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 503,
+    "indicator_id": 25,
+    "obs_date": "2006-12-31",
+    "value": 55.6206495230784,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 504,
+    "indicator_id": 25,
+    "obs_date": "2007-12-31",
+    "value": 55.8142306449781,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 505,
+    "indicator_id": 25,
+    "obs_date": "2008-12-31",
+    "value": 63.9719179502151,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 506,
+    "indicator_id": 25,
+    "obs_date": "2009-12-31",
+    "value": 76.0321802627381,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 507,
+    "indicator_id": 25,
+    "obs_date": "2010-12-31",
+    "value": 85.1547923110491,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 508,
+    "indicator_id": 25,
+    "obs_date": "2011-12-31",
+    "value": 89.7346954422037,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 509,
+    "indicator_id": 25,
+    "obs_date": "2012-12-31",
+    "value": 93.8330143343442,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 510,
+    "indicator_id": 25,
+    "obs_date": "2013-12-31",
+    "value": 95.5058927414252,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 511,
+    "indicator_id": 25,
+    "obs_date": "2014-12-31",
+    "value": 95.6360178458392,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 512,
+    "indicator_id": 25,
+    "obs_date": "2015-12-31",
+    "value": 96.1410808045622,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 513,
+    "indicator_id": 25,
+    "obs_date": "2016-12-31",
+    "value": 98.1169229551873,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 514,
+    "indicator_id": 25,
+    "obs_date": "2017-12-31",
+    "value": 97.2074691432871,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 515,
+    "indicator_id": 25,
+    "obs_date": "2018-12-31",
+    "value": 98.62934291533,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 516,
+    "indicator_id": 25,
+    "obs_date": "2019-12-31",
+    "value": 100.234364169849,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 517,
+    "indicator_id": 25,
+    "obs_date": "2020-12-31",
+    "value": 124.509268439559,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 518,
+    "indicator_id": 25,
+    "obs_date": "2021-12-31",
+    "value": 118.284809538371,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 519,
+    "indicator_id": 25,
+    "obs_date": "2022-12-31",
+    "value": 112.71753248772,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 520,
+    "indicator_id": 25,
+    "obs_date": "2023-12-31",
+    "value": 114.73985759209,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 521,
+    "indicator_id": 25,
+    "obs_date": "2024-12-31",
+    "value": 115.788609964778,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:26+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/GC.DOD.TOTL.GD.ZS"
+  },
+  {
+    "id": 522,
+    "indicator_id": 26,
+    "obs_date": "2000-12-31",
+    "value": -3.77979528145288,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 523,
+    "indicator_id": 26,
+    "obs_date": "2001-12-31",
+    "value": -3.58135081042407,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 524,
+    "indicator_id": 26,
+    "obs_date": "2002-12-31",
+    "value": -4.07172296220332,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 525,
+    "indicator_id": 26,
+    "obs_date": "2003-12-31",
+    "value": -4.45597894635773,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 526,
+    "indicator_id": 26,
+    "obs_date": "2004-12-31",
+    "value": -5.09880499584356,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 527,
+    "indicator_id": 26,
+    "obs_date": "2005-12-31",
+    "value": -5.64194252146049,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 528,
+    "indicator_id": 26,
+    "obs_date": "2006-12-31",
+    "value": -5.81369602716006,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 529,
+    "indicator_id": 26,
+    "obs_date": "2007-12-31",
+    "value": -4.98394802126925,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 530,
+    "indicator_id": 26,
+    "obs_date": "2008-12-31",
+    "value": -4.58066568259067,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 531,
+    "indicator_id": 26,
+    "obs_date": "2009-12-31",
+    "value": -2.50957534593534,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 532,
+    "indicator_id": 26,
+    "obs_date": "2010-12-31",
+    "value": -2.74500495748181,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 533,
+    "indicator_id": 26,
+    "obs_date": "2011-12-31",
+    "value": -2.78205420452095,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 534,
+    "indicator_id": 26,
+    "obs_date": "2012-12-31",
+    "value": -2.4320888988967,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 535,
+    "indicator_id": 26,
+    "obs_date": "2013-12-31",
+    "value": -1.90651646026408,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 536,
+    "indicator_id": 26,
+    "obs_date": "2014-12-31",
+    "value": -1.99192555169661,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 537,
+    "indicator_id": 26,
+    "obs_date": "2015-12-31",
+    "value": -2.13599122252893,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 538,
+    "indicator_id": 26,
+    "obs_date": "2016-12-31",
+    "value": -2.02080700931719,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 539,
+    "indicator_id": 26,
+    "obs_date": "2017-12-31",
+    "value": -1.77880983894536,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 540,
+    "indicator_id": 26,
+    "obs_date": "2018-12-31",
+    "value": -2.03056023581131,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 541,
+    "indicator_id": 26,
+    "obs_date": "2019-12-31",
+    "value": -1.87698392691322,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 542,
+    "indicator_id": 26,
+    "obs_date": "2020-12-31",
+    "value": -2.75842923421685,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 543,
+    "indicator_id": 26,
+    "obs_date": "2021-12-31",
+    "value": -3.60455110914793,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 544,
+    "indicator_id": 26,
+    "obs_date": "2022-12-31",
+    "value": -3.7320030916597,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 545,
+    "indicator_id": 26,
+    "obs_date": "2023-12-31",
+    "value": -3.3489507242629,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 546,
+    "indicator_id": 26,
+    "obs_date": "2024-12-31",
+    "value": -4.09115799081665,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 547,
+    "indicator_id": 26,
+    "obs_date": "2025-12-31",
+    "value": -3.8254126624569,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/BN.CAB.XOKA.GD.ZS"
+  },
+  {
+    "id": 548,
+    "indicator_id": 27,
+    "obs_date": "2000-12-31",
+    "value": 23.6783666531655,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 549,
+    "indicator_id": 27,
+    "obs_date": "2001-12-31",
+    "value": 22.17672222144,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 550,
+    "indicator_id": 27,
+    "obs_date": "2002-12-31",
+    "value": 21.7226602573604,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 551,
+    "indicator_id": 27,
+    "obs_date": "2003-12-31",
+    "value": 21.7456280086763,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 552,
+    "indicator_id": 27,
+    "obs_date": "2004-12-31",
+    "value": 22.6521453858971,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 553,
+    "indicator_id": 27,
+    "obs_date": "2005-12-31",
+    "value": 23.3757186121201,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 554,
+    "indicator_id": 27,
+    "obs_date": "2006-12-31",
+    "value": 23.5375300484967,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 555,
+    "indicator_id": 27,
+    "obs_date": "2007-12-31",
+    "value": 22.5575761277216,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 556,
+    "indicator_id": 27,
+    "obs_date": "2008-12-31",
+    "value": 21.0374883665128,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 557,
+    "indicator_id": 27,
+    "obs_date": "2009-12-31",
+    "value": 17.768753245858,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 558,
+    "indicator_id": 27,
+    "obs_date": "2010-12-31",
+    "value": 18.6722135353972,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 559,
+    "indicator_id": 27,
+    "obs_date": "2011-12-31",
+    "value": 19.0335385248926,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 560,
+    "indicator_id": 27,
+    "obs_date": "2012-12-31",
+    "value": 19.9507258841994,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 561,
+    "indicator_id": 27,
+    "obs_date": "2013-12-31",
+    "value": 20.3792642750296,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 562,
+    "indicator_id": 27,
+    "obs_date": "2014-12-31",
+    "value": 20.9011935276745,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 563,
+    "indicator_id": 27,
+    "obs_date": "2015-12-31",
+    "value": 21.4151895660781,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 564,
+    "indicator_id": 27,
+    "obs_date": "2016-12-31",
+    "value": 20.8879562484549,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 565,
+    "indicator_id": 27,
+    "obs_date": "2017-12-31",
+    "value": 21.1557690246563,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 566,
+    "indicator_id": 27,
+    "obs_date": "2018-12-31",
+    "value": 21.5690729259474,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 567,
+    "indicator_id": 27,
+    "obs_date": "2019-12-31",
+    "value": 21.6698091948266,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 568,
+    "indicator_id": 27,
+    "obs_date": "2020-12-31",
+    "value": 21.4377205146449,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 569,
+    "indicator_id": 27,
+    "obs_date": "2021-12-31",
+    "value": 21.4064022284747,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 570,
+    "indicator_id": 27,
+    "obs_date": "2022-12-31",
+    "value": 22.0268164402666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 571,
+    "indicator_id": 27,
+    "obs_date": "2023-12-31",
+    "value": 21.5701430454153,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 572,
+    "indicator_id": 27,
+    "obs_date": "2024-12-31",
+    "value": 21.5325967668865,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.GDI.TOTL.ZS"
+  },
+  {
+    "id": 573,
+    "indicator_id": 28,
+    "obs_date": "2000-12-31",
+    "value": 9.23333333333333,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 574,
+    "indicator_id": 28,
+    "obs_date": "2001-12-31",
+    "value": 6.92166666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 575,
+    "indicator_id": 28,
+    "obs_date": "2002-12-31",
+    "value": 4.675,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 576,
+    "indicator_id": 28,
+    "obs_date": "2003-12-31",
+    "value": 4.1225,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 577,
+    "indicator_id": 28,
+    "obs_date": "2004-12-31",
+    "value": 4.34,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 578,
+    "indicator_id": 28,
+    "obs_date": "2005-12-31",
+    "value": 6.18916666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 579,
+    "indicator_id": 28,
+    "obs_date": "2006-12-31",
+    "value": 7.9575,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 580,
+    "indicator_id": 28,
+    "obs_date": "2007-12-31",
+    "value": 8.05,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 581,
+    "indicator_id": 28,
+    "obs_date": "2008-12-31",
+    "value": 5.0875,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 582,
+    "indicator_id": 28,
+    "obs_date": "2009-12-31",
+    "value": 3.25,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 583,
+    "indicator_id": 28,
+    "obs_date": "2010-12-31",
+    "value": 3.25,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 584,
+    "indicator_id": 28,
+    "obs_date": "2011-12-31",
+    "value": 3.25,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 585,
+    "indicator_id": 28,
+    "obs_date": "2012-12-31",
+    "value": 3.25,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 586,
+    "indicator_id": 28,
+    "obs_date": "2013-12-31",
+    "value": 3.25,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 587,
+    "indicator_id": 28,
+    "obs_date": "2014-12-31",
+    "value": 3.25,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 588,
+    "indicator_id": 28,
+    "obs_date": "2015-12-31",
+    "value": 3.26,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 589,
+    "indicator_id": 28,
+    "obs_date": "2016-12-31",
+    "value": 3.51166666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 590,
+    "indicator_id": 28,
+    "obs_date": "2017-12-31",
+    "value": 4.09666666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 591,
+    "indicator_id": 28,
+    "obs_date": "2018-12-31",
+    "value": 4.90416666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 592,
+    "indicator_id": 28,
+    "obs_date": "2019-12-31",
+    "value": 5.2825,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 593,
+    "indicator_id": 28,
+    "obs_date": "2020-12-31",
+    "value": 3.54416666666666,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 594,
+    "indicator_id": 28,
+    "obs_date": "2021-12-31",
+    "value": 3.25,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FR.INR.LEND"
+  },
+  {
+    "id": 595,
+    "indicator_id": 29,
+    "obs_date": "2000-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 596,
+    "indicator_id": 29,
+    "obs_date": "2001-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 597,
+    "indicator_id": 29,
+    "obs_date": "2002-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 598,
+    "indicator_id": 29,
+    "obs_date": "2003-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 599,
+    "indicator_id": 29,
+    "obs_date": "2004-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 600,
+    "indicator_id": 29,
+    "obs_date": "2005-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 601,
+    "indicator_id": 29,
+    "obs_date": "2006-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 602,
+    "indicator_id": 29,
+    "obs_date": "2007-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 603,
+    "indicator_id": 29,
+    "obs_date": "2008-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 604,
+    "indicator_id": 29,
+    "obs_date": "2009-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 605,
+    "indicator_id": 29,
+    "obs_date": "2010-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 606,
+    "indicator_id": 29,
+    "obs_date": "2011-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 607,
+    "indicator_id": 29,
+    "obs_date": "2012-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 608,
+    "indicator_id": 29,
+    "obs_date": "2013-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 609,
+    "indicator_id": 29,
+    "obs_date": "2014-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 610,
+    "indicator_id": 29,
+    "obs_date": "2015-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 611,
+    "indicator_id": 29,
+    "obs_date": "2016-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 612,
+    "indicator_id": 29,
+    "obs_date": "2017-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 613,
+    "indicator_id": 29,
+    "obs_date": "2018-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 614,
+    "indicator_id": 29,
+    "obs_date": "2019-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 615,
+    "indicator_id": 29,
+    "obs_date": "2020-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 616,
+    "indicator_id": 29,
+    "obs_date": "2021-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 617,
+    "indicator_id": 29,
+    "obs_date": "2022-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 618,
+    "indicator_id": 29,
+    "obs_date": "2023-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 619,
+    "indicator_id": 29,
+    "obs_date": "2024-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 620,
+    "indicator_id": 29,
+    "obs_date": "2025-12-31",
+    "value": 1.0,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:05:56+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/PA.NUS.FCRF"
+  },
+  {
+    "id": 621,
+    "indicator_id": 30,
+    "obs_date": "2000-12-31",
+    "value": 16.012404174596,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 622,
+    "indicator_id": 30,
+    "obs_date": "2001-12-31",
+    "value": 16.3870286722193,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 623,
+    "indicator_id": 30,
+    "obs_date": "2002-12-31",
+    "value": 16.8091752949092,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 624,
+    "indicator_id": 30,
+    "obs_date": "2003-12-31",
+    "value": 17.0775134716239,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 625,
+    "indicator_id": 30,
+    "obs_date": "2004-12-31",
+    "value": 16.9253415144982,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 626,
+    "indicator_id": 30,
+    "obs_date": "2005-12-31",
+    "value": 16.7784869209156,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 627,
+    "indicator_id": 30,
+    "obs_date": "2006-12-31",
+    "value": 16.6149714881645,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 628,
+    "indicator_id": 30,
+    "obs_date": "2007-12-31",
+    "value": 16.5345802275599,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 629,
+    "indicator_id": 30,
+    "obs_date": "2008-12-31",
+    "value": 16.8928566091177,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 630,
+    "indicator_id": 30,
+    "obs_date": "2009-12-31",
+    "value": 18.0226917262647,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 631,
+    "indicator_id": 30,
+    "obs_date": "2010-12-31",
+    "value": 17.503102457973,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 632,
+    "indicator_id": 30,
+    "obs_date": "2011-12-31",
+    "value": 17.3389311011443,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 633,
+    "indicator_id": 30,
+    "obs_date": "2012-12-31",
+    "value": 17.1430068355018,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 634,
+    "indicator_id": 30,
+    "obs_date": "2013-12-31",
+    "value": 17.0742820225825,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 635,
+    "indicator_id": 30,
+    "obs_date": "2014-12-31",
+    "value": 16.908258036484,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 636,
+    "indicator_id": 30,
+    "obs_date": "2015-12-31",
+    "value": 16.7227092651766,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 637,
+    "indicator_id": 30,
+    "obs_date": "2016-12-31",
+    "value": 16.7124550069795,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 638,
+    "indicator_id": 30,
+    "obs_date": "2017-12-31",
+    "value": 16.548610446425,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 639,
+    "indicator_id": 30,
+    "obs_date": "2018-12-31",
+    "value": 16.5723605297397,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 640,
+    "indicator_id": 30,
+    "obs_date": "2019-12-31",
+    "value": 16.6919895477686,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 641,
+    "indicator_id": 30,
+    "obs_date": "2020-12-31",
+    "value": 17.8578426895794,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 642,
+    "indicator_id": 30,
+    "obs_date": "2021-12-31",
+    "value": 17.055182686829,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 643,
+    "indicator_id": 30,
+    "obs_date": "2022-12-31",
+    "value": 16.5088836736607,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 644,
+    "indicator_id": 30,
+    "obs_date": "2023-12-31",
+    "value": 16.6374439392845,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 645,
+    "indicator_id": 30,
+    "obs_date": "2024-12-31",
+    "value": 16.7046339392602,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 646,
+    "indicator_id": 31,
+    "obs_date": "2000-12-31",
+    "value": 6.53199497269296,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 647,
+    "indicator_id": 31,
+    "obs_date": "2001-12-31",
+    "value": 6.8890593699167,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 648,
+    "indicator_id": 31,
+    "obs_date": "2002-12-31",
+    "value": 7.25745833839691,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 649,
+    "indicator_id": 31,
+    "obs_date": "2003-12-31",
+    "value": 8.12948626357009,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 650,
+    "indicator_id": 31,
+    "obs_date": "2004-12-31",
+    "value": 8.32186800551366,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 651,
+    "indicator_id": 31,
+    "obs_date": "2005-12-31",
+    "value": 8.10950772075692,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 652,
+    "indicator_id": 31,
+    "obs_date": "2006-12-31",
+    "value": 8.62716880197776,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 653,
+    "indicator_id": 31,
+    "obs_date": "2007-12-31",
+    "value": 8.34646967931201,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 654,
+    "indicator_id": 31,
+    "obs_date": "2008-12-31",
+    "value": 8.42378092010217,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 655,
+    "indicator_id": 31,
+    "obs_date": "2009-12-31",
+    "value": 9.58917814654342,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 656,
+    "indicator_id": 31,
+    "obs_date": "2010-12-31",
+    "value": 9.00591499311107,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 657,
+    "indicator_id": 31,
+    "obs_date": "2011-12-31",
+    "value": 9.05867718048359,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 658,
+    "indicator_id": 31,
+    "obs_date": "2012-12-31",
+    "value": 9.24878837149533,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 659,
+    "indicator_id": 31,
+    "obs_date": "2013-12-31",
+    "value": 9.51771996272418,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 660,
+    "indicator_id": 31,
+    "obs_date": "2014-12-31",
+    "value": 9.4250257185865,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 661,
+    "indicator_id": 31,
+    "obs_date": "2015-12-31",
+    "value": 9.74941376966575,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 662,
+    "indicator_id": 31,
+    "obs_date": "2016-12-31",
+    "value": 9.52781009028137,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 663,
+    "indicator_id": 31,
+    "obs_date": "2017-12-31",
+    "value": 9.12057115207813,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 664,
+    "indicator_id": 31,
+    "obs_date": "2018-12-31",
+    "value": 9.02123180420785,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 665,
+    "indicator_id": 31,
+    "obs_date": "2019-12-31",
+    "value": 8.80847129067065,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 666,
+    "indicator_id": 31,
+    "obs_date": "2020-12-31",
+    "value": 9.65575053126545,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 667,
+    "indicator_id": 31,
+    "obs_date": "2021-12-31",
+    "value": 9.24694161503832,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 668,
+    "indicator_id": 31,
+    "obs_date": "2022-12-31",
+    "value": 7.68965394773072,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 669,
+    "indicator_id": 31,
+    "obs_date": "2023-12-31",
+    "value": 7.4548740846574,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 670,
+    "indicator_id": 31,
+    "obs_date": "2024-12-31",
+    "value": 7.7446165133048,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 671,
+    "indicator_id": 31,
+    "obs_date": "2025-12-31",
+    "value": 7.53238764093054,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:44+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 672,
+    "indicator_id": 32,
+    "obs_date": "2000-12-31",
+    "value": 14.0239462637226,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 673,
+    "indicator_id": 32,
+    "obs_date": "2001-12-31",
+    "value": 14.535639012509,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 674,
+    "indicator_id": 32,
+    "obs_date": "2002-12-31",
+    "value": 15.0590423298955,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 675,
+    "indicator_id": 32,
+    "obs_date": "2003-12-31",
+    "value": 15.243622588149,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 676,
+    "indicator_id": 32,
+    "obs_date": "2004-12-31",
+    "value": 15.1583063740649,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 677,
+    "indicator_id": 32,
+    "obs_date": "2005-12-31",
+    "value": 15.0471459247069,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 678,
+    "indicator_id": 32,
+    "obs_date": "2006-12-31",
+    "value": 15.0044554761098,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 679,
+    "indicator_id": 32,
+    "obs_date": "2007-12-31",
+    "value": 15.1892867792327,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 680,
+    "indicator_id": 32,
+    "obs_date": "2008-12-31",
+    "value": 15.9340689845308,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 681,
+    "indicator_id": 32,
+    "obs_date": "2009-12-31",
+    "value": 16.8076926291334,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 682,
+    "indicator_id": 32,
+    "obs_date": "2010-12-31",
+    "value": 16.6858385201221,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 683,
+    "indicator_id": 32,
+    "obs_date": "2011-12-31",
+    "value": 16.0984239985661,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 684,
+    "indicator_id": 32,
+    "obs_date": "2012-12-31",
+    "value": 15.4758437477121,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 685,
+    "indicator_id": 32,
+    "obs_date": "2013-12-31",
+    "value": 14.9919585599706,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 686,
+    "indicator_id": 32,
+    "obs_date": "2014-12-31",
+    "value": 14.5516578754664,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 687,
+    "indicator_id": 32,
+    "obs_date": "2015-12-31",
+    "value": 14.2333167295426,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 688,
+    "indicator_id": 32,
+    "obs_date": "2016-12-31",
+    "value": 14.1100041249858,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 689,
+    "indicator_id": 32,
+    "obs_date": "2017-12-31",
+    "value": 13.8471337748498,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 690,
+    "indicator_id": 32,
+    "obs_date": "2018-12-31",
+    "value": 13.8442126445718,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 691,
+    "indicator_id": 32,
+    "obs_date": "2019-12-31",
+    "value": 13.9835585749329,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 692,
+    "indicator_id": 32,
+    "obs_date": "2020-12-31",
+    "value": 14.8775026630059,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 693,
+    "indicator_id": 32,
+    "obs_date": "2021-12-31",
+    "value": 14.2309724351013,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 694,
+    "indicator_id": 32,
+    "obs_date": "2022-12-31",
+    "value": 13.6769940249355,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 695,
+    "indicator_id": 32,
+    "obs_date": "2023-12-31",
+    "value": 13.5407140861824,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  },
+  {
+    "id": 696,
+    "indicator_id": 32,
+    "obs_date": "2024-12-31",
+    "value": 13.6249512893588,
+    "published_at": null,
+    "retrieved_at": "2026-11-27T13:09:45+00:00",
+    "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.CON.GOVT.ZS"
+  }
+]
