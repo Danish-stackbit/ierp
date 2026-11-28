@@ -129,7 +129,7 @@ def template_paper(articles: list[dict], indicators: list[dict], focus: str = ""
     headline = articles[0].get("title", "Isu Ekonomi") if articles else "Isu Ekonomi"
     title = focus or f"Analisis Ekonomi: {headline}"
     sources_md = "\n\n".join(apa_reference(a) for a in articles) or "Tidak ada sumber."
-    inds = "\n".join(_indicator_lines(indicators))
+    inds = "\n".join(_indicator_lines(indicators)) or "Tidak ada indikator tersimpan."
     news_list = "\n".join(
         f"- {a.get('source', '-')} — {a.get('title', '-')} ({a.get('url', '-')})" for a in articles
     )
@@ -157,35 +157,97 @@ makroekonomi, {articles[0].get('category', 'ekonomi') if articles else 'ekonomi'
 2. Bagaimana indikator ekonomi terkait bergerak pada periode yang tersedia?
 3. Apa implikasi potensial bagi Indonesia dan Asia Tenggara? (perlu analisis lanjutan)
 
-## 7. Data dan Sumber
+## 7. Metodologi Penelitian
+[FAKTA] Dokumen disusun dari {len(articles)} berita terpilih dan {len(indicators)} observasi indikator
+yang tersimpan pada basis data. Setiap angka dicatat beserta satuan, periode acuan, dan sumbernya.
+[KETERBATASAN] Tidak ada analisis kausal otomatis pada mode non-AI; tabel verifikasi pada bagian 8
+dihasilkan oleh mesin verifikasi IERP dari rekaman sumber, bukan oleh model bahasa.
+
 Indikator tersimpan:
 {inds}
 
 Sumber berita:
 {sources_md}
 
-## 8. Kerangka Ekonomi
+## 8. Tabel Verifikasi Data
+Tabel verifikasi dilampirkan otomatis oleh mesin verifikasi IERP.
+
+## 9. Kerangka Ekonomi
 [KETERBATASAN] Kerangka analitis belum disusun (mode non-AI).
 
-## 9. Analisis dan Pembahasan
+## 10. Analisis dan Pembahasan
 [KETERBATASAN] Tidak ada analisis naratif otomatis. Bagian ini perlu ditulis peneliti.
 
-## 10. Potensi Implikasi Ekonomi
+## 11. Mekanisme Transmisi Ekonomi
+[KETERBATASAN] Belum dianalisis. Saluran yang perlu dibahas manual: harga produsen ke harga
+konsumen, upah ke biaya per unit, produktivitas ke margin, harga impor ke inflasi domestik, dan
+ekspektasi inflasi ke suku bunga.
+
+## 12. Interpretasi Alternatif
+[KETERBATASAN] Belum disusun. Pertimbangkan bias komposisi, efek musiman, revisi data, dan
+kemungkinan bahwa pergerakan yang sama memiliki penyebab lain.
+
+## 13. Potensi Implikasi Ekonomi
 Belum dianalisis.
 
-## 11. Risiko dan Keterbatasan
-- Dokumen dibuat tanpa model AI; tidak ada interpretasi otomatis.
-- Data indikator mungkin tidak lengkap atau tidak sebaris waktu dengan berita.
-- Klaim harus diverifikasi pada sumber primer.
+## 14. Risiko dan Ketidakpastian
+- Angka dapat direvisi pada rilis berikutnya.
+- Data indikator mungkin tidak sebaris waktu dengan berita.
+- Sebagian klaim belum diverifikasi pada sumber primer.
 
-## 12. Kesimpulan
+## 15. Keterbatasan Data
+- Dokumen dibuat tanpa model AI; tidak ada interpretasi otomatis.
+- Cakupan data terbatas pada yang tersimpan di basis data lokal.
+- Tidak ada data volume perdagangan, margin, atau ekspektasi inflasi.
+
+## 16. Kesimpulan
 [KETERBATASAN] Kesimpulan analitis belum tersedia.
 
-## 13. Referensi
+## 17. Referensi
 {sources_md}
 
-> Dokumen ini bukan makalah yang telah ditelaah sejawat (peer-reviewed).
+> Dokumen ini bukan makalah yang telah ditelaah sejawat (peer-reviewed) dan belum siap terbit.
 """
+
+
+def replace_section(text: str, num: str, title: str, body: str) -> str:
+    """Ganti isi satu bagian tanpa menyentuh heading dan bagian lain."""
+    match = _heading_pattern(num, title).search(text or "")
+    if not match:
+        return text
+    rest = text[match.end():]
+    following = re.search(r"^#{1,4}[ \t]", rest, re.MULTILINE)
+    tail = rest[following.start():] if following else ""
+    return text[:match.end()] + "\n\n" + body.strip() + "\n\n" + tail
+
+
+def human_review_checklist(summary: dict | None = None) -> str:
+    """Daftar periksa tinjauan manusia yang selalu menempel di akhir makalah."""
+    counts = summary or {}
+    lines = [
+        "---",
+        "",
+        "## Daftar Periksa Tinjauan Manusia",
+        "",
+        "- [ ] Setiap angka pada Tabel Verifikasi Data sudah dibandingkan dengan sumber primer.",
+        "- [ ] Klaim berstatus *belum terverifikasi* sudah dicoret, diperbaiki, atau diberi catatan.",
+        "- [ ] Satuan dan periode acuan (bulanan, kuartalan, tahunan, annualized) sudah diperiksa ulang.",
+        "- [ ] Semua tautan sumber dapat dibuka dan mengarah ke publikasi yang dimaksud.",
+        "- [ ] Interpretasi dipisahkan dari fakta; hipotesis diberi label [HIPOTESIS].",
+        "- [ ] Tidak ada klaim sebab-akibat tanpa bukti identifikasi yang memadai.",
+        "- [ ] Keterbatasan data dan ketidakpastian sudah dinyatakan.",
+        "- [ ] Makalah belum ditandai siap terbit sebelum seluruh butir di atas selesai.",
+    ]
+    if counts:
+        lines += [
+            "",
+            f"Ringkasan klaim: {counts.get('total', 0)} total · {counts.get('VERIFIED', 0)} terverifikasi · "
+            f"{counts.get('PARTIALLY_VERIFIED', 0)} terverifikasi sebagian · "
+            f"{counts.get('UNVERIFIED', 0)} belum terverifikasi · "
+            f"{counts.get('CONTRADICTED', 0)} bertentangan · "
+            f"{counts.get('SOURCE_UNAVAILABLE', 0)} sumber tidak tersedia.",
+        ]
+    return "\n".join(lines) + "\n"
 
 
 def apa_reference(article: dict) -> str:

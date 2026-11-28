@@ -17,6 +17,8 @@ PAGES = [
     "Data Ekonomi",
     "Ruang Riset",
     "Makalah Riset",
+    "Riset Mendalam",
+    "Publication Studio",
     "Pengaturan AI",
     "Arsip",
 ]
@@ -56,6 +58,30 @@ def main() -> int:
         if at.exception:
             return fail(f"pilih indikator: {[str(e) for e in at.exception]}")
         print("OK    pilih indikator ekonomi")
+
+    # Publication Studio: dokumen tersimpan dapat dipilih tanpa menjalankan AI.
+    at.sidebar.radio[0].set_value("Publication Studio")
+    at.run()
+    if at.exception:
+        return fail(f"Publication Studio: {[str(e) for e in at.exception]}")
+    if len(at.selectbox) >= 2:
+        at.selectbox[1].set_value(at.selectbox[1].options[0]).run()
+        if at.exception:
+            return fail(f"pilih dokumen publikasi: {[str(e) for e in at.exception]}")
+        print("OK    pilih dokumen publikasi")
+    print("OK    render Publication Studio")
+
+    # Riset Mendalam: daftar proyek dan progres tahap.
+    at.sidebar.radio[0].set_value("Riset Mendalam")
+    at.run()
+    if at.exception:
+        return fail(f"Riset Mendalam: {[str(e) for e in at.exception]}")
+    if len(at.selectbox):
+        at.selectbox[0].set_value(at.selectbox[0].options[0]).run()
+        if at.exception:
+            return fail(f"pilih proyek riset: {[str(e) for e in at.exception]}")
+        print("OK    pilih proyek riset")
+    print("OK    render Riset Mendalam")
 
     # Interaksi: buka arsip analisis tersimpan (jika ada).
     at.sidebar.radio[0].set_value("Arsip")

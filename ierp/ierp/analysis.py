@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 
 from ierp import db, econ, reports
+from ierp import verification as verifier
 from ierp.ai import prompts, providers
 
 
@@ -189,7 +190,7 @@ def summarize_news(news_id: int, path=None) -> dict:
 
 
 def generate_paper(news_ids: list[int], focus: str = "", profile: str = "LONG_REPORT",
-                   path=None, use_ai: bool = True) -> dict:
+                   path=None, use_ai: bool = True, verification_topic: str = "") -> dict:
     if not news_ids:
         raise ValueError("Pilih minimal satu berita")
     with db.session(path) as conn:
@@ -245,6 +246,28 @@ def generate_paper(news_ids: list[int], focus: str = "", profile: str = "LONG_RE
     if not all(a.get("published_at") for a in articles):
         warnings.append("Sebagian berita tidak memiliki tanggal terbit.")
 
+    # ---------------------------------------------------------- verifikasi fakta
+    claims: list[dict] = []
+    if verification_topic:
+        claims.extend(verifier.claims_for_topic(verification_topic))
+    claims.extend(verifier.claims_from_indicators(indicators))
+    v_summary = verifier.summary(claims)
+    if claims:
+        content = reports.replace_section(
+            content, "8", "Tabel Verifikasi Data", verifier.render_table_markdown(claims)
+        )
+        verification = (f"{v_summary['VERIFIED']}/{v_summary['total']} klaim terverifikasi pada sumber "
+                        "primer (mesin verifikasi IERP); tinjauan manusia tetap diperlukan")
+        if v_summary[verifier.CONTRADICTED]:
+            warnings.append(f"{v_summary[verifier.CONTRADICTED]} klaim bertentangan dengan sumber primer.")
+        if v_summary[verifier.UNVERIFIED]:
+            warnings.append(f"{v_summary[verifier.UNVERIFIED]} klaim belum terverifikasi; "
+                            "makalah belum siap terbit.")
+        if v_summary[verifier.SOURCE_UNAVAILABLE]:
+            warnings.append(f"{v_summary[verifier.SOURCE_UNAVAILABLE]} klaim bersumber pada halaman "
+                            "yang tidak dapat diakses.")
+    content += "\n" + reports.human_review_checklist(v_summary if claims else None)
+
     sources = [f"{a['source']}: {a['url']}" for a in articles]
     body = _provenance(provider, model, verification, sources) + content
     slug = f"{reports.slugify(title, 55)}-{dt.date.today().isoformat()}"
@@ -261,6 +284,8 @@ def generate_paper(news_ids: list[int], focus: str = "", profile: str = "LONG_RE
         )
         paper_id = int(cursor.lastrowid)
         conn.commit()
+    if claims:
+        verifier.save_claims(paper_id, claims, path=path)
     file_path = reports.save_markdown(reports.config.PAPER_DIR, f"{slug}-{paper_id}", body)
     with db.session(path) as conn:
         conn.execute("UPDATE research_papers SET file_path=? WHERE id=?",
@@ -278,6 +303,7 @@ def generate_paper(news_ids: list[int], focus: str = "", profile: str = "LONG_RE
         "content": body,
         "used_ai": provider != "non-AI",
         "sources": sources,
+        "claims": v_summary,
     }
 
 

@@ -26,6 +26,28 @@ PROVIDERS_FILE = CONFIG_DIR / "ai_providers.json"
 
 load_dotenv(ROOT / ".env")
 
+
+def _load_streamlit_secrets() -> None:
+    """Salin kunci dari Streamlit Cloud (menu Secrets) ke environment variable.
+
+    Di Streamlit Community Cloud tidak ada berkas .env, jadi kunci diletakkan di
+    menu *Secrets*. Nilai yang sudah ada di environment tidak pernah ditimpa, dan
+    ketika aplikasi dijalankan lokal (tanpa berkas secrets) fungsi ini tidak
+    melakukan apa pun.
+    """
+    try:
+        import streamlit as st
+
+        secrets = dict(st.secrets)
+    except Exception:  # streamlit tidak ada / berkas secrets belum dibuat
+        return
+    for key, value in secrets.items():
+        if isinstance(value, str) and key not in os.environ:
+            os.environ[key] = value.strip()
+
+
+_load_streamlit_secrets()
+
 DB_PATH = Path(os.getenv("IERP_DB", str(DB_DIR / "ierp.db")))
 USER_AGENT = os.getenv(
     "IERP_USER_AGENT",

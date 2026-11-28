@@ -26,11 +26,20 @@ opsional. Tidak ada Docker, tidak ada model lokal, tidak ada GPU, tidak ada lang
   impor CSV untuk BPS/BI/Eurostat/BIS dan sumber resmi lain.
 - **Manajer AI multi-penyedia**: Gemini, Groq, Cerebras, OpenRouter; banyak model per penyedia;
   prioritas, fallback otomatis, cooldown rate-limit, log setiap permintaan.
-- **Analisis berita 15 bagian** dan **makalah riset 13 bagian** dalam bahasa Indonesia profesional,
+- **Analisis berita 15 bagian** dan **makalah riset 17 bagian** dalam bahasa Indonesia profesional,
   dengan label `[FAKTA]`, `[KONTEKS]`, `[INTERPRETASI]`, `[HIPOTESIS]`, `[PROYEKSI]`.
+- **Mesin verifikasi fakta**: tabel verifikasi 9 kolom dihasilkan dari rekaman sumber primer
+  (bukan dari model AI), dengan status `VERIFIED`, `PARTIALLY_VERIFIED`, `UNVERIFIED`,
+  `CONTRADICTED`, `SOURCE_UNAVAILABLE`, waktu verifikasi, dan tinjauan manusia.
 - **Mode non-AI**: template terstruktur yang hanya memuat metadata dan data resmi yang tersimpan.
+- **Publication Studio**: lima agen (Research Editor, Art Director, Data Visualization, Publication Layout,
+  Quality Reviewer) mengubah makalah menjadi dokumen siap terbit dengan tiga tema (Academic, Institutional,
+  Editorial), model dokumen terstruktur, grafik dari nilai basis data, serta ekspor PDF/DOCX/HTML/Markdown.
+- **Deep Research Intelligence Engine**: 14 tahap riset dengan artefak per tahap yang dapat diperiksa
+  (pertanyaan, hipotesis, dataset, perhitungan, kritik, sintesis), jejak bukti, laporan kualitas, dan
+  kemampuan melanjutkan riset yang terhenti.
 - **Ekspor** CSV, JSON, Markdown, dan DOCX. Semua keluaran disimpan di `research/` dan `data/exports/`.
-- **Dashboard 7 halaman** Streamlit berbahasa Indonesia, ringan untuk laptop tanpa GPU.
+- **Dashboard 9 halaman** Streamlit berbahasa Indonesia, ringan untuk laptop tanpa GPU.
 
 ---
 
@@ -91,7 +100,7 @@ python -m ierp.cli status
 
 ```
 ierp/
-├── app.py                     # dashboard Streamlit (7 halaman)
+├── app.py                     # dashboard Streamlit (9 halaman)
 ├── ierp/
 │   ├── config.py              # path, environment, pemuatan feed & penyedia
 │   ├── db.py                  # skema SQLite, migrasi aman, pengaturan
@@ -99,18 +108,39 @@ ierp/
 │   ├── classify.py            # kategori + skor relevansi transparan
 │   ├── econ.py                # World Bank, FRED, impor CSV resmi
 │   ├── analysis.py            # alur analisis berita & makalah
+│   ├── verification.py        # mesin verifikasi klaim, tabel, tinjauan manusia
 │   ├── reports.py             # template non-AI, validasi, ekspor MD/DOCX/JSON
 │   ├── cli.py                 # perintah tanpa Streamlit
-│   └── ai/
-│       ├── providers.py       # manajer multi-penyedia + fallback + log
-│       └── prompts.py         # prompt analisis 15 bagian & makalah 13 bagian
+│   ├── ai/
+│   │   ├── providers.py       # manajer multi-penyedia + fallback + log
+│   │   └── prompts.py         # prompt analisis 15 bagian & makalah 17 bagian
+│   ├── publication/           # Publication Studio
+│   │   ├── model.py           # skema dokumen terstruktur + parser Markdown
+│   │   ├── themes.py          # 3 sistem desain (Academic/Institutional/Editorial) + CSS
+│   │   ├── charts.py          # grafik dari nilai basis data (SVG/ReportLab/Plotly)
+│   │   ├── render.py          # HTML, PDF, DOCX, Markdown + rencana halaman
+│   │   ├── agents.py          # 5 agen desain/editorial + fallback non-AI
+│   │   ├── quality.py         # 11 pemeriksaan sebelum publikasi
+│   │   ├── store.py           # tabel publications + versi
+│   │   └── service.py         # orkestrasi pembuatan & regenerasi dokumen
+│   └── deep_research/         # Deep Research Intelligence Engine
+│       ├── engine.py          # 14 tahap, resume, makalah, laporan kualitas
+│       ├── agents.py          # 7 agen riset + jejak bukti
+│       ├── quant.py           # statistik & regresi deterministik
+│       └── brief.py           # Mode A: economic intelligence brief
 ├── config/
 │   ├── feeds.json             # daftar sumber berita
-│   └── ai_providers.json      # daftar penyedia AI & model (tanpa kunci API)
+│   ├── ai_providers.json      # daftar penyedia AI & model (tanpa kunci API)
+│   └── verification_sources.json # rekaman sumber primer + kutipan bukti
 ├── tools/
 │   ├── check_feeds.py         # cek kesehatan seluruh feed RSS
+│   ├── verify_sources.py      # periksa ulang klaim ke BLS/World Bank (tanpa AI)
 │   └── app_smoke_test.py      # render semua halaman + interaksi filter
-├── tests/test_core.py         # 36 uji inti
+├── tests/
+│   ├── test_core.py           # 36 uji inti
+│   ├── test_verification.py   # 28 uji mesin verifikasi
+│   ├── test_publication.py    # 26 uji Publication Studio
+│   └── test_deep_research.py  # 20 uji Deep Research Engine
 ├── docs/                      # contoh keluaran nyata (boleh dipublikasikan)
 ├── data/                      # database, raw, processed, exports (di-ignore Git)
 ├── research/                  # daily_briefs, news_analysis, research_papers (di-ignore Git)
@@ -171,6 +201,10 @@ dan tidak pernah disimpan di SQLite, log, atau dashboard.
 
 Tanpa satu pun kunci, aplikasi berjalan dalam mode non-AI (fitur inti tetap lengkap).
 
+Saat aplikasi dijalankan di Streamlit Community Cloud, kunci diisi lewat menu **Secrets**
+(format TOML) dan dibaca otomatis oleh `ierp/config.py`; lihat
+[`docs/DEPLOY-CLOUD.md`](docs/DEPLOY-CLOUD.md).
+
 ### 6.2 Sumber berita (`config/feeds.json`)
 
 Setiap entri: `name`, `url`, `category`, `region`, `source_type`, `enabled`.
@@ -228,6 +262,42 @@ Lima profil: `FAST_SUMMARY`, `DEEP_RESEARCH`, `STRUCTURED_EXTRACTION`, `LONG_REP
 Setiap profil punya `temperature` dan `max_tokens` sendiri (lihat `ierp/ai/providers.py`), serta pilihan
 **otomatis** (mengikuti prioritas penyedia) atau **manual** (penyedia/model tertentu lebih dulu).
 Mode manual tetap beralih ke model lain bila model pilihan gagal.
+
+---
+
+### 6.5 Verifikasi fakta & tinjauan manusia
+
+Setiap makalah membawa tabel verifikasi yang **dihasilkan mesin** dari rekaman sumber, bukan dari model AI.
+Rekaman sumber disimpan di `config/verification_sources.json`: metadata rilis (penerbit, nomor rilis,
+tanggal publikasi, periode acuan) dan kutipan bukti (*evidence snippet*) untuk tiap klaim.
+
+Status yang didukung:
+
+| Status | Arti |
+|---|---|
+| `VERIFIED` | Kutipan bukti ditemukan pada sumber dan nilai yang dilaporkan cocok dengan nilai pada kutipan. |
+| `PARTIALLY_VERIFIED` | Sumber dapat diakses, tetapi nilai pembanding belum ada. |
+| `UNVERIFIED` | Belum ada bukti yang cocok (termasuk halaman yang berubah). |
+| `CONTRADICTED` | Sumber menyebut angka berbeda dari yang dilaporkan. |
+| `SOURCE_UNAVAILABLE` | Sumber tidak dapat diakses (jaringan/HTTP error). |
+
+Keluaran model bahasa tidak pernah otomatis berstatus `VERIFIED`; teks AI hanya menjadi klaim yang harus
+melewati pemeriksaan. Halaman **Makalah Riset** menampilkan ringkasan verifikasi, tabel sumber, peringatan
+kualitas riset, formulir tinjauan per klaim (setujui/tandai keliru/catatan), catatan peninjau, serta ekspor
+Markdown, DOCX, dan JSON verifikasi. Tombol **Verifikasi ulang daring** memeriksa ulang setiap URL sumber;
+bila gagal, status menjadi `SOURCE_UNAVAILABLE` — bukan terverifikasi.
+
+Pemeriksaan lewat terminal (tanpa AI, tanpa kunci API):
+
+```powershell
+python tools/verify_sources.py --list-topics
+python tools/verify_sources.py --topic us_bls_2026_10
+python tools/verify_sources.py --paper 4 --apply
+```
+
+Menambah paket verifikasi baru: tambahkan topik, sumber, dan klaim pada `config/verification_sources.json`,
+lalu pilih paket itu saat membuat makalah. Jangan menandai klaim `VERIFIED` tanpa kutipan bukti dan nilai
+pembanding dari sumber primer.
 
 ---
 
@@ -340,8 +410,8 @@ diimpor dari CSV resmi karena API BPS/BI memerlukan kunci dan struktur yang beru
 ## 11. Pengujian
 
 ```powershell
-python -m pytest -q            # 36 uji
-python tools/app_smoke_test.py # 7 halaman + interaksi filter/indikator
+python -m pytest -q            # 110 uji (36 inti + 28 verifikasi + 26 publikasi + 20 riset mendalam)
+python tools/app_smoke_test.py # 9 halaman + interaksi filter/indikator/dokumen/proyek
 python tools/check_feeds.py    # kesehatan feed
 ```
 
@@ -351,7 +421,7 @@ ringkasan harian, fallback 429/401/503, cooldown, batas waktu, ringkasan berlabe
 menimpa berkas, jejak bukti tersimpan, pengaturan, migrasi model usang tanpa menimpa kustomisasi,
 integritas database, cadangan, impor CSV (valid & rusak), dan ekspor DOCX.
 
-Status pengujian versi ini: **36 uji lulus**, seluruh halaman dashboard berhasil dirender beserta
+Status pengujian versi ini: **110 uji lulus**, seluruh halaman dashboard berhasil dirender beserta
 interaksi pencarian berita, pemilihan indikator, dan pembukaan arsip, pengumpulan
 nyata dari 26 feed berhasil, sinkronisasi World Bank menyimpan ratusan observasi, dan seluruh wheel
 Windows CPython 3.12 tersedia. Jalur AI dengan kunci asli **belum** diuji — uji sendiri lewat
@@ -386,7 +456,25 @@ folder terpisah (mis. `docs/`) setelah Anda meninjaunya; jangan meng-commit selu
 
 ---
 
-## 13. Troubleshooting
+## 13. Menjalankan online 24 jam (tanpa laptop menyala)
+
+Panduan lengkap, termasuk batasan paket gratis: [`docs/DEPLOY-CLOUD.md`](docs/DEPLOY-CLOUD.md).
+Ringkasannya:
+
+1. Unggah paket bersih (`ierp-github.zip`, tanpa `data/`, `.env`, `*.db`) ke repositori GitHub **public**.
+2. Buka <https://share.streamlit.io> → **Create app** → pilih repo, branch `main`, main file `app.py`,
+   Python **3.12**.
+3. Isi kunci API di **Advanced settings → Secrets** (format TOML), bukan di `.env`.
+4. **Deploy**, lalu jalankan **Kumpulkan berita sekarang** pada penggunaan pertama.
+
+Catatan penting: filesystem Streamlit Community Cloud bersifat **sementara**, sehingga database SQLite
+di cloud bisa kembali kosong setelah aplikasi tidur dan dibangunkan lagi. Simpan riset penting di
+komputer lokal; cloud dipakai untuk akses jarak jauh dan demo. Tidak ada login: siapa pun yang punya
+alamat aplikasi bisa membukanya.
+
+---
+
+## 14. Troubleshooting
 
 | Masalah | Solusi |
 |---|---|
@@ -405,7 +493,7 @@ folder terpisah (mis. `docs/`) setelah Anda meninjaunya; jangan meng-commit selu
 
 ---
 
-## 14. Privasi, etika, dan batasan biaya
+## 15. Privasi, etika, dan batasan biaya
 
 - Data riset dan database tersimpan lokal; tidak ada telemetri.
 - Permintaan ke penyedia AI mengirim judul/deskripsi RSS dan data indikator yang dipilih; jangan
@@ -416,3 +504,115 @@ folder terpisah (mis. `docs/`) setelah Anda meninjaunya; jangan meng-commit selu
 - Semua keluaran AI wajib ditinjau manusia sebelum dipublikasikan sebagai riset.
 
 Lisensi kode: bebas dipakai dan dimodifikasi untuk keperluan pribadi maupun publikasi riset.
+
+---
+
+## 16. Publication Studio
+
+Publication Studio mengubah makalah yang **sudah selesai** menjadi dokumen siap terbit. Ia tidak
+menghasilkan riset baru dan tidak pernah menimpa makalah asli: setiap publikasi adalah baris baru di
+tabel `publications` dengan nomor versi.
+
+### 16.1 Lima agen
+
+| Agen | Tugas | Tanpa AI (fallback) |
+|---|---|---|
+| **Research Editor** | Menajamkan abstrak & memeriksa konsistensi judul–abstrak–kesimpulan | Pemeriksaan heuristik: panjang abstrak, tumpang tindih kata judul, kata kunci, label bukti |
+| **Art Director** | Memilih tipografi, warna, spasi, hierarki, dan komposisi sampul | Preset tema lengkap (tidak kehilangan kualitas dasar) |
+| **Data Visualization** | Memilih grafik dari nilai basis data, dengan satuan/periode/sumber | Selalu deterministik: grafik dibangun dari `paper_claims`/`indicator_observations` |
+| **Publication Layout** | Menentukan sampul, daftar isi, penempatan grafik, header/footer | Komposisi deterministik dari struktur dokumen |
+| **Quality Reviewer** | Memeriksa integritas angka, sitasi, satuan, keterangan, luapan, duplikasi | Selalu deterministik (11 pemeriksaan) |
+
+Keluaran agen divalidasi. Bila usulan AI mengubah angka, usulan ditolak dan versi asli dipertahankan —
+penolakan itu tercatat pada laporan agen.
+
+### 16.2 Tiga tema
+
+| Tema | Ciri | Cocok untuk |
+|---|---|---|
+| **Academic** | Serif, margin lebar, penomoran tabel/grafik, sampul klasik | kertas riset formal |
+| **Institutional** | Sans, palet navy, kotak ringkasan eksekutif, daftar isi, sampul berpita | laporan kebijakan ekonomi |
+| **Editorial** | Judul besar, ruang lega, aksen merah, sampul majalah, drop cap | publikasi riset modern |
+
+### 16.3 Alur pakai
+
+1. Buka **Publication Studio**.
+2. Pilih makalah, tema, dan metadata (judul, subjudul, penulis, tanggal).
+3. **Buat publikasi** → kelima agen berjalan dan empat format dirender.
+4. Periksa **Laporan kualitas** (LULUS / PERHATIAN / GAGAL). Temuan GAGAL memblokir persetujuan.
+5. **Regenerasi desain** membuat versi baru tanpa menghasilkan ulang riset.
+6. **Setujui** atau **Tolak** dengan nama peninjau dan catatan; keputusan masuk ke catatan riset.
+
+### 16.4 Format keluaran
+
+Berkas disimpan di `data/exports/publications/pub-<id>-v<versi>/`:
+
+- `*.pdf` — mesin PDF memakai **WeasyPrint** bila pustaka sistemnya tersedia (tipografi paling rapi),
+  jika tidak otomatis memakai **ReportLab** yang murni Python sehingga tetap jalan di Windows.
+- `*.docx` — dapat diedit di Word; grafik disertakan sebagai tabel data (gambar hanya bila `kaleido` terpasang).
+- `*.html` — pratinjau mandiri, grafik SVG, siap dicetak dari browser.
+- `*.md` — sumber teks terstruktur untuk pengarsipan dan diff.
+
+### 16.5 Jaminan integritas
+
+Tema dan tata letak tidak pernah mengubah nilai numerik, definisi indikator, periode acuan, tanggal
+publikasi, URL sumber, kesimpulan, atau sitasi. Pemeriksaan `Integritas angka` membandingkan seluruh
+angka makalah sumber dengan dokumen terstruktur; bila ada yang hilang atau berubah, statusnya GAGAL.
+Grafik diperiksa terhadap basis data (`Nilai grafik vs basis data`), bukan terhadap keluaran model.
+
+---
+
+## 17. Deep Research Intelligence Engine
+
+Dua mode dipisahkan dengan tegas:
+
+- **Mode A — Economic Intelligence Brief** (`Riset Mendalam` → Brief): ringkasan perkembangan, indikator
+  kunci, interpretasi awal, sumber. Brief **tidak** diubah otomatis menjadi makalah.
+- **Mode B — Deep Macroeconomic Research**: 14 tahap dengan artefak yang bisa diperiksa.
+
+### 17.1 Empat belas tahap
+
+1. Masalah penelitian · 2. Pertanyaan & hipotesis · 3. Ruang lingkup · 4. Literatur & teori ·
+5. Pengumpulan data · 6. Verifikasi data · 7. Konteks historis · 8. Mekanisme ekonomi ·
+9. Analisis kuantitatif · 10. Penjelasan alternatif · 11. Sintesis & evaluasi hipotesis ·
+12. Keterbatasan · 13. Penyusunan makalah · 14. Kirim ke Publication Studio.
+
+Setiap tahap disimpan di `research_stages` segera setelah selesai; tahap yang gagal dicatat dan dapat
+diulang. Setelah aplikasi ditutup atau koneksi terputus, cukup tekan **Jalankan semua tahap** untuk
+melanjutkan — tahap yang sudah selesai tidak diulang.
+
+### 17.2 Tujuh agen riset
+
+Research Question Architect, Research Literature Analyst, Economic Data Investigator, Economic Mechanism
+Analyst, Quantitative Research Analyst, Counterargument & Critical Thinking Analyst, Research Synthesis
+Writer. Semuanya punya jalur non-AI: hipotesis dari template, mekanisme dari kerangka transmisi, kritik
+dari daftar periksa kritis, sintesis dari data yang benar-benar tersimpan.
+
+Literatur **tidak dikarang**: tanpa pengambilan teks paper, sistem hanya menampilkan portal institusi
+otoritatif dan sumber primer pada registry verifikasi, disertai pernyataan keterbatasan eksplisit.
+
+### 17.3 Perhitungan, bukan karangan
+
+Statistik deskriptif, laju perubahan, rata-rata bergerak, titik balik, korelasi Pearson, dan OLS dua
+variabel dihitung Python (`ierp/deep_research/quant.py`) dari observasi tersimpan, lengkap dengan n,
+periode, dan peringatan bahwa korelasi bukan kausalitas. Model bahasa hanya menulis penalaran.
+
+### 17.4 Jejak bukti dan laporan kualitas
+
+`research_evidence` mencatat setiap klaim penting: jenis (`verified_fact`, `data_finding`,
+`interpretation`, `hypothesis`, `forecast`, `unverified`), sumber, periode acuan, metode, dan bagian.
+Laporan kualitas berisi kekuatan, kelemahan, bukti yang hilang, kekhawatiran metodologis, dan saran —
+tanpa skor yang diklaim sebagai bukti validitas ilmiah.
+
+---
+
+## 18. Batasan baru yang perlu diketahui
+
+- PDF dengan **WeasyPrint** memerlukan pustaka sistem (pango/gobject). Di Windows, pakai jalur
+  ReportLab bawaan atau instal GTK bila menginginkan tipografi WeasyPrint. Aplikasi tidak pernah
+  mengklaim PDF berhasil bila backend tidak menghasilkan berkas.
+- DOCX menyertakan grafik sebagai tabel data; gambar grafik hanya muncul bila `kaleido` dipasang
+  (`pip install kaleido`, opsional).
+- Literatur akademik tidak diunduh otomatis. Ketiadaan ini dinyatakan di setiap makalah, bukan ditutupi.
+- Semua angka hasil Deep Research tetap perlu ditinjau manusia; sistem tidak mengklaim menemukan
+  kausalitas.

@@ -8,9 +8,12 @@ from pathlib import Path
 import pandas as pd
 import plotly.express as px
 import streamlit as st
+import streamlit.components.v1 as components
 
-from ierp import analysis, classify, collect, config, db, econ, reports
+from ierp import analysis, classify, collect, config, db, econ, reports, verification
 from ierp.ai import providers
+from ierp.deep_research import brief as dr_brief, engine as dr_engine
+from ierp.publication import service as pub_service, store as pub_store, themes as pub_themes
 
 st.set_page_config(page_title="IERP — Riset Ekonomi Independen", page_icon="📊", layout="wide")
 db.init_db()
@@ -22,6 +25,8 @@ PAGES = [
     "Data Ekonomi",
     "Ruang Riset",
     "Makalah Riset",
+    "Riset Mendalam",
+    "Publication Studio",
     "Pengaturan AI",
     "Arsip",
 ]
@@ -497,13 +502,28 @@ def page_paper() -> None:
     c1, c2 = st.columns([2, 1])
     focus = c1.text_input("Fokus riset (opsional)", placeholder="Transmisi kebijakan moneter AS ke pasar keuangan Indonesia")
     profile = c2.selectbox("Profil model", ["LONG_REPORT", "DEEP_RESEARCH", "GENERAL_ANALYSIS"])
+    topic_labels = {"": "Tanpa paket verifikasi"}
+    for item in verification.topics():
+        topic_labels[item["key"]] = f"{item['label']} — {item['claim_count']} klaim"
+    topic_choice = st.selectbox(
+        "Paket verifikasi fakta", list(topic_labels), format_func=lambda key: topic_labels[key],
+        help="Tabel verifikasi makalah dihasilkan dari rekaman sumber primer, bukan dari keluaran model AI.",
+    )
     if st.button("Buat makalah", type="primary"):
         if not selected:
             st.warning("Pilih minimal satu berita.")
         else:
             with st.spinner("Menyusun makalah..."):
-                result = analysis.generate_paper(selected, focus=focus, profile=profile)
+                result = analysis.generate_paper(selected, focus=focus, profile=profile,
+                                                 verification_topic=topic_choice)
             st.success(f"Makalah #{result['id']} tersimpan. Model: {result['provider']} / {result['model']}")
+            claims = result.get("claims") or {}
+            if claims.get("total"):
+                st.info(
+                    f"Verifikasi: {claims['VERIFIED']} terverifikasi · "
+                    f"{claims['PARTIALLY_VERIFIED']} sebagian · {claims['UNVERIFIED']} belum · "
+                    f"{claims['CONTRADICTED']} bertentangan · {claims['SOURCE_UNAVAILABLE']} sumber tidak tersedia"
+                )
             for warning in result["warnings"]:
                 st.warning(warning)
             st.rerun()
@@ -515,22 +535,132 @@ def page_paper() -> None:
         label = st.selectbox("Makalah", list(options))
         record = options[label]
         edited = st.text_area("Isi makalah", record["content_md"], height=480)
-        c1, c2, c3 = st.columns(3)
-        if c1.button("Simpan perubahan"):
+        if st.button("Simpan perubahan"):
             analysis.update_paper(record["id"], edited, status="review")
             st.success("Perubahan tersimpan (database dan berkas Markdown asli).")
-        c2.download_button("Unduh Markdown", edited.encode("utf-8"),
-                           file_name=f"makalah-{record['id']}.md", mime="text/markdown")
-        docx = docx_bytes(edited, f"makalah-{record['id']}")
-        if docx:
-            c3.download_button("Unduh DOCX", docx, file_name=f"makalah-{record['id']}.docx",
-                               mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document")
+        st.caption("Ekspor Markdown, DOCX, dan JSON verifikasi tersedia pada bagian E di bawah.")
         st.caption(f"Model: {record['provider']} / {record['model']} · Status: {record['status']} · "
                    f"Verifikasi: {record['verification']} · Sumber: {record['news_ids']}")
         for warning in parse_json_field(record["warnings"], []):
             st.warning(warning)
         if record["file_path"]:
             st.caption(f"Berkas tersimpan: {record['file_path']}")
+
+        # ------------------------------------------------------ verifikasi & tinjauan
+        claims = verification.claims_for_paper(record["id"])
+        stats = verification.summary(claims)
+        quality = verification.quality(claims)
+
+        st.divider()
+        st.markdown("### A. Ringkasan verifikasi")
+        metrics = [
+            ("Total klaim", stats["total"]), ("Terverifikasi", stats[verification.VERIFIED]),
+            ("Sebagian", stats[verification.PARTIALLY_VERIFIED]),
+            ("Belum", stats[verification.UNVERIFIED]),
+            ("Bertentangan", stats[verification.CONTRADICTED]),
+            ("Sumber tidak ada", stats[verification.SOURCE_UNAVAILABLE]),
+        ]
+        for column, (label, value) in zip(st.columns(6), metrics):
+            column.metric(label, value)
+        st.caption(f"Kelengkapan bukti: {quality['completeness_pct']}% · "
+                   f"Ditandai siap terbit: {'ya' if quality['publication_ready'] else 'belum'}")
+        if claims:
+            c1, c2 = st.columns([1, 3])
+            if c1.button("Verifikasi ulang daring", key=f"reverify_{record['id']}"):
+                with st.spinner("Memeriksa ulang setiap URL sumber..."):
+                    updated = verification.verify_claims(claims)
+                verification.replacing_claims(record["id"], updated)
+                st.success("Status verifikasi diperbarui.")
+                st.rerun()
+            c2.caption("Memeriksa ulang halaman BLS/World Bank secara langsung. Butuh koneksi internet; "
+                       "bila gagal, status menjadi *sumber tidak tersedia* — bukan terverifikasi.")
+
+        st.markdown("### B. Verifikasi sumber")
+        if claims:
+            frame = pd.DataFrame([
+                {
+                    "Indikator": c["indicator"],
+                    "Nilai dilaporkan": c["reported_value"],
+                    "Nilai sumber": c["source_value"] or "-",
+                    "Satuan": c["unit"],
+                    "Periode acuan": c["reference_period"],
+                    "Tanggal publikasi": c["publication_date"] or "-",
+                    "Penyesuaian musiman": c["seasonal_adjustment"],
+                    "Status laju": c["rate_status"],
+                    "URL sumber": c["source_url"],
+                    "Status verifikasi": verification.STATUS_LABELS.get(c["status"], c["status"]),
+                    "Diverifikasi pada": c["verified_at"] or "-",
+                }
+                for c in claims
+            ])
+            st.dataframe(frame, hide_index=True, width="stretch")
+        else:
+            st.info("Makalah ini belum memiliki klaim terverifikasi. "
+                    "Buat ulang dengan memilih paket verifikasi fakta.")
+
+        st.markdown("### C. Kualitas riset")
+        if quality["warnings"]:
+            for warning in quality["warnings"]:
+                st.warning(warning)
+        else:
+            st.success("Tidak ada peringatan kualitas yang tercatat.")
+
+        st.markdown("### D. Tinjauan manusia")
+        if claims:
+            decisions = {"": "belum ditinjau", "approved": "setujui bukti",
+                         "flagged": "tandai keliru", "corrected": "sudah dikoreksi", "note": "catatan saja"}
+            for claim in claims:
+                status_label = verification.STATUS_LABELS.get(claim["status"], claim["status"])
+                with st.expander(f"{status_label} · {claim['indicator']}", expanded=False):
+                    st.caption(f"Dilaporkan: **{claim['reported_value']} {claim['unit']}** · "
+                               f"Periode: {claim['reference_period']} · Sumber: {claim['source_url']}")
+                    if claim["source_value"]:
+                        st.caption(f"Nilai pada sumber: {claim['source_value']} · "
+                                   f"Kutipan: {claim['evidence_snippet'] or '-'}")
+                    if claim["note"]:
+                        st.caption(f"Catatan mesin: {claim['note']}")
+                    current = claim["reviewer_decision"] or ""
+                    decision = st.radio(
+                        "Keputusan peninjau", list(decisions),
+                        index=list(decisions).index(current) if current in decisions else 0,
+                        format_func=lambda key: decisions[key], horizontal=True,
+                        key=f"dec_{claim['id']}",
+                    )
+                    note = st.text_input("Catatan peninjau", value=claim["reviewer_note"] or "",
+                                         key=f"note_{claim['id']}")
+                    if st.button("Simpan keputusan", key=f"save_dec_{claim['id']}"):
+                        verification.set_review(claim["id"], decision, note)
+                        st.success("Keputusan tersimpan.")
+                        st.rerun()
+
+        with st.expander("Catatan riset peninjau", expanded=False):
+            note_text = st.text_area("Catatan baru", key=f"rnote_{record['id']}",
+                                     placeholder="Contoh: angka PPI sudah dicek ulang; tabel BLS berubah pada revisi berikutnya.")
+            if st.button("Simpan catatan riset", key=f"rnote_save_{record['id']}"):
+                verification.add_review_note(record["id"], note_text)
+                st.success("Catatan tersimpan.")
+                st.rerun()
+            for note in verification.review_notes(record["id"]):
+                st.markdown(f"- `{note['created_at'][:16]}` — {note['body']}")
+
+        st.markdown("### E. Ekspor")
+        e1, e2, e3 = st.columns(3)
+        e1.download_button("Unduh Markdown", edited.encode("utf-8"),
+                           file_name=f"makalah-{record['id']}.md", mime="text/markdown",
+                           key=f"dl_md_{record['id']}")
+        docx = docx_bytes(edited, f"makalah-{record['id']}")
+        if docx:
+            e2.download_button("Unduh DOCX", docx, file_name=f"makalah-{record['id']}.docx",
+                               mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                               key=f"dl_docx_{record['id']}")
+        e3.download_button(
+            "Unduh JSON verifikasi",
+            json.dumps(verification.to_json(record["id"], claims, dict(record)),
+                       ensure_ascii=False, indent=2, default=str).encode("utf-8"),
+            file_name=f"makalah-{record['id']}-verifikasi.json", mime="application/json",
+            key=f"dl_json_{record['id']}",
+        )
+
         if record["evidence"]:
             with st.expander("Jejak bukti (audit)"):
                 st.json(parse_json_field(record["evidence"], {}))
@@ -736,6 +866,382 @@ def page_archive() -> None:
             st.info("Belum ada catatan.")
 
 
+# ------------------------------------------------------------ Riset Mendalam
+def _trim_payload(payload: dict) -> dict:
+    """Potong seri data panjang agar tetap bisa diperiksa di layar."""
+    trimmed = {}
+    for key, value in (payload or {}).items():
+        if key == "dataset" and isinstance(value, list):
+            trimmed[key] = [
+                {**{k: v for k, v in item.items() if k != "series"},
+                 "series_tail": (item.get("series") or [])[-5:]}
+                for item in value
+            ]
+        elif isinstance(value, list) and len(value) > 40:
+            trimmed[key] = value[:40]
+        else:
+            trimmed[key] = value
+    return trimmed
+
+
+def page_deep_research() -> None:
+    st.subheader("Riset Mendalam")
+    st.caption(
+        "Mode A (Economic Intelligence Brief) merangkum perkembangan terbaru. Mode B (Deep Macroeconomic "
+        "Research) menjalankan 14 tahap riset dengan artefak yang dapat diperiksa. Semua angka dihitung "
+        "Python dari data tersimpan; model bahasa hanya menulis penalaran."
+    )
+
+    with st.form("deep_research_form"):
+        c1, c2 = st.columns([2, 1])
+        topic = c1.text_input("Topik riset", placeholder="Tekanan upah dan inflasi jasa di Amerika Serikat")
+        mode_label = c2.selectbox("Mode", ["Riset mendalam (Mode B)", "Brief intelijen (Mode A)"])
+        question = st.text_input("Pertanyaan riset (opsional, sangat dianjurkan)",
+                                 placeholder="Sejauh mana kondisi pasar tenaga kerja menjelaskan persistensi inflasi 2026?")
+        c3, c4, c5 = st.columns(3)
+        geography = c3.selectbox("Geografi", list(econ.COUNTRIES.values()), index=1)
+        period = c4.text_input("Periode", placeholder="2015–2026")
+        depth = c5.selectbox("Kedalaman", ["ringkas", "standard", "dalam"], index=1)
+        use_ai = st.checkbox("Gunakan model AI (bila kunci tersedia)", value=True,
+                            help="Tanpa AI, seluruh tahap tetap berjalan dengan hasil deterministik.")
+        news_pick = st.multiselect(
+            "Berita untuk brief (khusus Mode A)", [],
+            help="Pilih berita tersimpan; Mode A tidak mengubah brief menjadi makalah.") if mode_label.startswith("Brief") else []
+        submitted = st.form_submit_button("Mulai", type="primary")
+
+    if submitted:
+        try:
+            if mode_label.startswith("Brief"):
+                if not news_pick:
+                    st.warning("Pilih minimal satu berita untuk brief.")
+                else:
+                    with st.spinner("Menyusun brief..."):
+                        result = dr_brief.build_brief(news_pick, focus=topic, use_ai=use_ai)
+                    st.success(f"Brief #{result['id']} tersimpan.")
+                    st.markdown(result["markdown"])
+            elif not topic.strip() and not question.strip():
+                st.warning("Isi topik atau pertanyaan riset.")
+            else:
+                project_id = dr_engine.create_project(
+                    topic=topic, question=question, geography=geography, period=period,
+                    depth=depth, mode=dr_engine.MODE_DEEP)
+                st.session_state["dr_project"] = project_id
+                st.success(f"Proyek riset #{project_id} dibuat. Jalankan tahap di bawah.")
+        except Exception as exc:  # noqa: BLE001
+            st.error(f"Gagal memulai: {exc}")
+
+    with db.session() as conn:
+        projects = conn.execute("SELECT * FROM research_projects ORDER BY id DESC LIMIT 40").fetchall()
+    if not projects:
+        st.info("Belum ada proyek riset mendalam.")
+        return
+
+    st.divider()
+    labels = {f"#{p['id']} — {p['topic'][:80]} ({p['status']})": p["id"] for p in projects}
+    default_index = 0
+    current = st.session_state.get("dr_project")
+    keys = list(labels)
+    if current:
+        for idx, key in enumerate(keys):
+            if labels[key] == current:
+                default_index = idx
+                break
+    chosen = st.selectbox("Proyek riset", keys, index=default_index)
+    project_id = labels[chosen]
+    st.session_state["dr_project"] = project_id
+    info = dr_engine.status(project_id)
+    record = info["project"]
+
+    m1, m2, m3, m4 = st.columns(4)
+    m1.metric("Progres", f"{info['progress']}%")
+    m2.metric("Tahap selesai", len(info["completed"]))
+    m3.metric("Tahap gagal", len(info["failed"]))
+    m4.metric("Makalah", record.get("paper_id") or "-")
+    st.progress(info["progress"] / 100, text=f"Tahap berikutnya: {info['next_step']} — {info['next_name']}")
+
+    b1, b2, b3 = st.columns(3)
+    if b1.button("Jalankan tahap berikutnya", key=f"dr_next_{project_id}"):
+        if info["next_step"]:
+            with st.spinner(f"Menjalankan tahap {info['next_step']}..."):
+                result = dr_engine.run_step(project_id, info["next_step"], use_ai=use_ai)
+            if result["status"] == "failed":
+                st.error(f"Tahap gagal: {result.get('error')}")
+            else:
+                st.success(f"Tahap {result['step']} selesai ({result.get('method', '-')}).")
+            st.rerun()
+    if b2.button("Jalankan semua tahap", key=f"dr_all_{project_id}", type="primary"):
+        progress = st.progress(0, text="Menyiapkan...")
+        runner = [num for num, _, _ in dr_engine.STEPS]
+        errors = []
+        for idx, num in enumerate(runner, start=1):
+            progress.progress((idx - 1) / len(runner),
+                              text=f"Tahap {num}: {dr_engine.STEP_NAMES[num]}")
+            result = dr_engine.run_step(project_id, num, use_ai=use_ai)
+            if result["status"] == "failed":
+                errors.append(result.get("error"))
+                break
+            if result["status"] == "skipped":
+                continue
+        progress.progress(1.0, text="Selesai")
+        if errors:
+            st.error(f"Riset berhenti pada tahap {result['step']}: {errors[-1]}")
+        else:
+            st.success("Seluruh tahap selesai.")
+        st.rerun()
+    if b3.button("Evaluasi kualitas riset", key=f"dr_quality_{project_id}"):
+        report = dr_engine.evaluate_quality(project_id)
+        st.session_state[f"dr_quality_report_{project_id}"] = report
+        st.rerun()
+    st.caption("Tahap yang selesai tersimpan di SQLite; setelah gangguan, cukup tekan "
+               "\"Jalankan semua tahap\" untuk melanjutkan.")
+
+    st.markdown("### Tahap riset")
+    status_labels = {"pending": "belum", "running": "berjalan", "done": "selesai",
+                     "failed": "gagal", "skipped": "dilewati"}
+    st.dataframe(pd.DataFrame([
+        {"#": row["step"], "Tahap": row["name"], "Status": status_labels.get(row["status"], row["status"]),
+         "Metode": (row.get("method") or "-")[:80], "Gagal": (row.get("error") or "")[:60]}
+        for row in info["stages"]]), hide_index=True, width="stretch")
+
+    for row in info["stages"]:
+        if row["status"] not in ("done", "skipped") or not row.get("payload_data"):
+            continue
+        with st.expander(f"{row['step']}. {row['name']} — {status_labels.get(row['status'], row['status'])}"):
+            st.json(_trim_payload(row["payload_data"]))
+
+    with db.session() as conn:
+        papers = conn.execute("SELECT id, title FROM research_papers WHERE id=?",
+                              (record.get("paper_id") or 0,)).fetchone()
+    if papers:
+        st.markdown(f"### Makalah: {papers['title']}")
+        paper = pub_service.load_paper(papers["id"])
+        if paper and paper.get("file_path"):
+            path = reports.resolve_saved_path(paper["file_path"])
+            if path.exists():
+                st.download_button("Unduh makalah (Markdown)", path.read_bytes(),
+                                   file_name=path.name, mime="text/markdown",
+                                   key=f"dr_paper_dl_{papers['id']}")
+        if st.button("Kirim ke Publication Studio", key=f"dr_pub_{papers['id']}"):
+            try:
+                result = pub_service.create_publication(papers["id"], theme="institutional",
+                                                        use_ai=use_ai)
+                st.success(f"Publikasi #{result['id']} dibuat (tema {result['theme']}). "
+                           "Buka halaman Publication Studio.")
+            except Exception as exc:  # noqa: BLE001
+                st.error(f"Gagal membuat publikasi: {exc}")
+
+    report = st.session_state.get(f"dr_quality_report_{project_id}") or (record.get("quality_json") and
+                                                                          json.loads(record["quality_json"]))
+    if report:
+        st.markdown("### Laporan kualitas riset")
+        st.caption(report.get("note", ""))
+        q1, q2 = st.columns(2)
+        q1.markdown("**Kekuatan**")
+        for item in report.get("strengths", []):
+            q1.markdown(f"- {item}")
+        q2.markdown("**Kelemahan**")
+        for item in report.get("weaknesses", []):
+            q2.markdown(f"- {item}")
+        if report.get("missing_evidence"):
+            st.markdown("**Bukti yang masih hilang**")
+            for item in report["missing_evidence"]:
+                st.markdown(f"- {item}")
+        with st.expander("Dimensi penilaian dan rekomendasi"):
+            st.json(report.get("dimensions", {}))
+            for item in report.get("recommendations", []):
+                st.markdown(f"- {item}")
+
+    rows = dr_engine.evidence(project_id)
+    if rows:
+        st.markdown("### Jejak bukti")
+        st.dataframe(pd.DataFrame(rows)[["claim", "claim_type", "source", "reference_period",
+                                         "method", "section", "status"]],
+                     hide_index=True, width="stretch", height=280)
+
+
+# ------------------------------------------------------------ Publication Studio
+def _publication_downloads(record: dict) -> None:
+    files = record.get("files") or {}
+    columns = st.columns(4)
+    specs = [("pdf", "PDF", "application/pdf"), ("docx", "DOCX",
+              "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
+             ("html", "HTML", "text/html"), ("markdown", "Markdown", "text/markdown")]
+    for column, (kind, label, mime) in zip(columns, specs):
+        path = files.get(kind)
+        if path and Path(path).exists():
+            column.download_button(label, Path(path).read_bytes(), file_name=Path(path).name,
+                                   mime=mime, key=f"pub_{kind}_{record['id']}")
+        else:
+            column.caption(f"{label}: tidak tersedia")
+    if files.get("pdf_backend"):
+        st.caption(f"Mesin PDF: {files['pdf_backend']}.")
+
+
+def page_publication() -> None:
+    st.subheader("Publication Studio")
+    st.caption(
+        "Mengubah makalah riset yang sudah ada menjadi dokumen siap terbit. Lima agen berjalan berurutan, "
+        "isi riset tidak pernah diubah, dan tidak ada dokumen yang dianggap terbit tanpa persetujuan manusia."
+    )
+    with db.session() as conn:
+        papers = conn.execute(
+            "SELECT id, title, category, created_at FROM research_papers ORDER BY id DESC LIMIT 100").fetchall()
+    if not papers:
+        st.info("Belum ada makalah. Buat makalah lebih dahulu di halaman Makalah Riset atau Riset Mendalam.")
+        return
+
+    st.markdown("### A. Buat publikasi baru")
+    options = {f"#{p['id']} — {p['title'][:85]} ({p['created_at'][:10]})": p["id"] for p in papers}
+    chosen = st.selectbox("Makalah", list(options))
+    paper_id = options[chosen]
+    with db.session() as conn:
+        row = conn.execute("SELECT * FROM research_papers WHERE id=?", (paper_id,)).fetchone()
+    theme_rows = pub_themes.specs_table()
+    theme_labels = {row["theme"]: row["label"] for row in theme_rows}
+    c1, c2, c3 = st.columns([1, 1, 2])
+    theme = c1.selectbox("Tema", list(theme_labels), format_func=lambda key: theme_labels[key])
+    use_ai = c2.checkbox("Gunakan AI", value=True, key="pub_use_ai",
+                         help="Tanpa AI, desain memakai preset tema dan seluruh render tetap berjalan.")
+    date_value = c3.date_input("Tanggal publikasi", value=dt.date.today())
+    c4, c5, c6 = st.columns([2, 1, 1])
+    title = c4.text_input("Judul dokumen", value=row["title"])
+    subtitle = c5.text_input("Subjudul", value="")
+    author = c6.text_input("Penulis", value="IERP Research Desk")
+    with st.expander("Pratinjau identitas visual tema"):
+        for spec_row in theme_rows:
+            st.markdown(
+                f"**{spec_row['label']}** — {spec_row['tagline']}  \n"
+                f"<span style='background:{spec_row['accent']};color:#fff;padding:2px 8px;"
+                f"border-radius:3px;font-size:12px'>{spec_row['theme']}</span> "
+                f"<span style='color:{spec_row['accent']}'>■ warna aksen</span> "
+                f"Ukuran dasar {spec_row['base_size_pt']} pt · sampul {spec_row['cover']}",
+                unsafe_allow_html=True)
+    if st.button("Buat publikasi", type="primary"):
+        with st.spinner("Menjalankan lima agen dan merender empat format..."):
+            try:
+                result = pub_service.create_publication(
+                    paper_id, theme=theme, use_ai=use_ai,
+                    author=author, subtitle=subtitle,
+                    publication_date=str(date_value), path=None)
+                if title.strip() and title != row["title"]:
+                    pub_service.update_metadata(result["id"], title=title)
+                st.session_state["pub_current"] = result["id"]
+                st.success(f"Publikasi #{result['id']} v{result['version']} dibuat (tema {result['theme']})."
+                           f" Klaim terverifikasi: {result['claims']}")
+                st.rerun()
+            except Exception as exc:  # noqa: BLE001
+                st.error(f"Gagal membuat publikasi: {exc}")
+
+    publications = pub_store.list_all(limit=100)
+    if not publications:
+        return
+    st.divider()
+    st.markdown("### B. Dokumen tersimpan")
+    st.dataframe(pd.DataFrame([
+        {"ID": p["id"], "Makalah": p["paper_id"], "Versi": p["version"], "Tema": p["theme"],
+         "Status": p["status"], "Dibuat": (p.get("created_at") or "")[:16],
+         "Kualitas": f"{(p.get('quality') or {}).get('summary', {}).get('pass', 0)} lulus / "
+                     f"{(p.get('quality') or {}).get('summary', {}).get('warn', 0)} perhatian / "
+                     f"{(p.get('quality') or {}).get('summary', {}).get('fail', 0)} gagal"}
+        for p in publications]), hide_index=True, width="stretch")
+
+    labels = {f"#{p['id']} v{p['version']} — {p['title'][:70]} [{p['status']}]": p["id"]
+              for p in publications}
+    default_index = 0
+    current = st.session_state.get("pub_current")
+    if current:
+        for idx, (label, pid) in enumerate(labels.items()):
+            if pid == current:
+                default_index = idx
+                break
+    selected_label = st.selectbox("Pilih dokumen", list(labels), index=default_index)
+    pub_id = labels[selected_label]
+    st.session_state["pub_current"] = pub_id
+    record = pub_store.get(pub_id)
+    quality = record.get("quality") or {}
+    summary = quality.get("summary", {})
+
+    st.markdown("### C. Laporan kualitas")
+    counts = st.columns(4)
+    counts[0].metric("Lulus", str(summary.get("pass", 0)))
+    counts[1].metric("Perhatian", summary.get("warn", 0))
+    counts[2].metric("Gagal", summary.get("fail", 0))
+    counts[3].metric("Siap terbit", "ya" if quality.get("publication_ready") else "belum")
+    status_map = {"pass": "LULUS", "warn": "PERHATIAN", "fail": "GAGAL"}
+    st.dataframe(pd.DataFrame([
+        {"Pemeriksaan": c["label"], "Status": status_map.get(c["status"], c["status"]),
+         "Keterangan": c["detail"], "Contoh temuan": "; ".join(c.get("items", [])[:3])}
+        for c in quality.get("checks", [])]), hide_index=True, width="stretch")
+    st.caption(f"Diperiksa: {quality.get('checked_at', '-')}. Persetujuan akhir tetap milik manusia.")
+
+    if record.get("agents"):
+        st.markdown("### D. Agen yang dijalankan")
+        st.dataframe(pd.DataFrame(record["agents"]), hide_index=True, width="stretch")
+
+    st.markdown("### E. Berkas dan pratinjau")
+    _publication_downloads(record)
+    files = record.get("files") or {}
+    if files.get("html") and Path(files["html"]).exists():
+        with st.expander("Pratinjau dokumen (HTML)"):
+            components.html(Path(files["html"]).read_text(encoding="utf-8"), height=780,
+                            scrolling=True)
+
+    st.markdown("### F. Ubah metadata dan desain")
+    meta = record.get("meta") or {}
+    c1, c2, c3 = st.columns(3)
+    new_title = c1.text_input("Judul", value=meta.get("title", ""), key=f"pt_{pub_id}")
+    new_sub = c2.text_input("Subjudul", value=meta.get("subtitle", ""), key=f"ps_{pub_id}")
+    new_author = c3.text_input("Penulis", value=meta.get("author", ""), key=f"pa_{pub_id}")
+    d1, d2, d3 = st.columns(3)
+    if d1.button("Simpan metadata", key=f"save_meta_{pub_id}"):
+        pub_service.update_metadata(pub_id, title=new_title, subtitle=new_sub,
+                                    author=new_author)
+        st.success("Metadata diperbarui dan dokumen dirender ulang.")
+        st.rerun()
+    regen_theme = d2.selectbox("Tema baru", list(theme_labels), format_func=lambda k: theme_labels[k],
+                               key=f"regen_theme_{pub_id}")
+    if d2.button("Regenerasi desain", key=f"regen_{pub_id}"):
+        with st.spinner("Membuat versi desain baru..."):
+            result = pub_service.regenerate_design(pub_id, theme=regen_theme, use_ai=use_ai)
+        st.session_state["pub_current"] = result["id"]
+        st.success(f"Versi desain baru #{result['id']} v{result['version']} dibuat; isi riset tidak dihasilkan ulang.")
+        st.rerun()
+    if d3.button("Render ulang berkas", key=f"rerender_{pub_id}"):
+        pub_service.rerender(pub_id)
+        st.success("Berkas dirender ulang dari model tersimpan.")
+        st.rerun()
+
+    st.markdown("### G. Persetujuan manusia")
+    st.caption(f"Status saat ini: **{record['status']}** · "
+               f"disetujui: {record.get('approved_at') or '-'} oleh {record.get('approved_by') or '-'}")
+    e1, e2 = st.columns([1, 2])
+    reviewer = e1.text_input("Nama peninjau", value="peninjau manusia", key=f"rev_{pub_id}")
+    note = e2.text_input("Catatan keputusan", key=f"note_{pub_id}")
+    f1, f2 = st.columns(2)
+    if f1.button("Setujui dokumen", key=f"approve_{pub_id}", type="primary"):
+        try:
+            pub_service.approve(pub_id, "approved", reviewer=reviewer, note=note)
+            st.success("Dokumen disetujui.")
+            st.rerun()
+        except ValueError as exc:
+            st.error(str(exc))
+    if f2.button("Tolak dokumen", key=f"reject_{pub_id}"):
+        pub_service.approve(pub_id, "rejected", reviewer=reviewer, note=note)
+        st.warning("Dokumen ditolak dan dicatat pada catatan riset.")
+        st.rerun()
+
+    with st.expander("Spesifikasi desain (JSON)"):
+        st.json(record.get("design") or {})
+    with st.expander("Model dokumen terstruktur (ringkas)"):
+        doc = record.get("doc") or {}
+        st.json({"meta": doc.get("meta", {}),
+                 "sections": [{"number": s.get("number"), "title": s.get("title"),
+                               "blocks": len(s.get("blocks", []))} for s in doc.get("sections", [])],
+                 "charts": [{"id": c.get("id"), "title": c.get("title"), "unit": c.get("unit"),
+                             "period": c.get("period")} for c in doc.get("charts", [])],
+                 "references": len(doc.get("references", []))})
+
+
 # ---------------------------------------------------------------------- Utama
 def main() -> None:
     st.sidebar.title("IERP")
@@ -760,6 +1266,8 @@ def main() -> None:
         "Data Ekonomi": page_econ,
         "Ruang Riset": page_workspace,
         "Makalah Riset": page_paper,
+        "Riset Mendalam": page_deep_research,
+        "Publication Studio": page_publication,
         "Pengaturan AI": page_ai,
         "Arsip": page_archive,
     }[page]()

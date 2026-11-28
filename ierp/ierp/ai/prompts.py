@@ -26,14 +26,30 @@ PAPER_SECTIONS = [
     ("4", "Pendahuluan"),
     ("5", "Latar Belakang dan Konteks"),
     ("6", "Pertanyaan Penelitian"),
-    ("7", "Data dan Sumber"),
-    ("8", "Kerangka Ekonomi"),
-    ("9", "Analisis dan Pembahasan"),
-    ("10", "Potensi Implikasi Ekonomi"),
-    ("11", "Risiko dan Keterbatasan"),
-    ("12", "Kesimpulan"),
-    ("13", "Referensi"),
+    ("7", "Metodologi Penelitian"),
+    ("8", "Tabel Verifikasi Data"),
+    ("9", "Kerangka Ekonomi"),
+    ("10", "Analisis dan Pembahasan"),
+    ("11", "Mekanisme Transmisi Ekonomi"),
+    ("12", "Interpretasi Alternatif"),
+    ("13", "Potensi Implikasi Ekonomi"),
+    ("14", "Risiko dan Ketidakpastian"),
+    ("15", "Keterbatasan Data"),
+    ("16", "Kesimpulan"),
+    ("17", "Referensi"),
 ]
+
+METHOD_RULES = """Aturan metodologis yang WAJIB dipatuhi:
+- Bedakan perubahan bulanan (m/m), kuartalan, tahunan (YoY), laju tahunan kuartalan (annualized/SAAR),
+  dan angka preliminary vs revised. Sebutkan satuannya setiap kali mengutip angka.
+- Jangan pernah mengurangi pertumbuhan ECI dari pertumbuhan produktivitas; keduanya mengukur hal berbeda.
+  Untuk biaya tenaga kerja relatif terhadap output, gunakan unit labor costs (ULC).
+- Jangan menyimpulkan upah riil dengan membandingkan kenaikan upah nominal (dolar) dengan inflasi CPI.
+  Gunakan laju persentase dengan periode acuan yang sama.
+- Jangan menyimpulkan perubahan neraca perdagangan dari indeks harga impor/ekspor; indeks itu mengukur harga,
+  bukan volume atau nilai.
+- Jangan menyatakan satu indikator menyebabkan indikator lain hanya karena keduanya bergerak bersamaan.
+  Sebut korelasi sebagai korelasi; mekanisme sebab-akibat harus diberi label [HIPOTESIS] sampai ada bukti."""
 
 LABEL_RULES = """Aturan pelabelan yang WAJIB dipakai:
 - [FAKTA] untuk pernyataan yang tercantum langsung pada sumber yang diberikan.
@@ -137,13 +153,20 @@ INSTRUKSI
 {sections}
 3. Bagian 1 berisi satu baris judul makalah. Bagian 3 berisi 4-6 kata kunci dipisahkan koma.
 4. Bagian 6 memuat 2-3 pertanyaan penelitian yang eksplisit.
-5. Bagian 7 hanya menyebut data yang benar-benar tersedia di atas, lengkap dengan periode dan sumber;
-   sebutkan secara jujur bila data terbatas.
-6. Bagian 13 memakai gaya APA 7 untuk sumber yang diberikan. Jangan mengarang jurnal, penulis,
+5. Bagian 7 menjelaskan metode: sumber yang dipakai, satuan, periode acuan, dan batas verifikasi.
+6. Bagian 8 CUKUP diisi satu baris: "Tabel verifikasi dilampirkan otomatis oleh mesin verifikasi IERP."
+   JANGAN membuat tabel angka sendiri; tabel itu dihasilkan sistem dari rekaman sumber.
+7. Bagian 11 harus menjelaskan mekanisme transmisi (CPI-PPI, upah-produktivitas-ULC, ekspektasi inflasi,
+   suku bunga kebijakan, yield obligasi, harga impor) sebagai saluran yang mungkin, bukan kepastian.
+8. Bagian 12 memuat interpretasi alternatif yang masuk akal dan ketidakpastian pengukuran.
+9. Bagian 17 memakai gaya APA 7 untuk sumber yang diberikan. Jangan mengarang jurnal, penulis,
    DOI, atau URL. Jika hanya ada berita dan data resmi, sitasi keduanya.
-7. Tandai interpretasi AI dengan [INTERPRETASI] dan batasan bukti dengan [KETERBATASAN].
-8. Jangan menyatakan makalah ini telah ditelaah sejawat (peer-reviewed).
+10. Tandai interpretasi AI dengan [INTERPRETASI], hipotesis dengan [HIPOTESIS], dan batasan bukti
+    dengan [KETERBATASAN].
+11. Jangan menyatakan makalah ini telah ditelaah sejawat (peer-reviewed) atau siap terbit.
 {LABEL_RULES}
+
+{METHOD_RULES}
 
 Keluarkan hanya markdown."""
     return [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": user}]

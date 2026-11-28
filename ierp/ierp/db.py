@@ -127,11 +127,114 @@ CREATE TABLE IF NOT EXISTS ai_request_logs (
 );
 CREATE INDEX IF NOT EXISTS idx_logs_created ON ai_request_logs(created_at);
 
+CREATE TABLE IF NOT EXISTS paper_claims (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    paper_id INTEGER NOT NULL,
+    indicator TEXT NOT NULL,
+    reported_value TEXT,
+    unit TEXT,
+    reference_period TEXT,
+    publication_date TEXT,
+    seasonal_adjustment TEXT,
+    rate_status TEXT,
+    source_url TEXT,
+    source_value TEXT,
+    evidence_snippet TEXT,
+    status TEXT DEFAULT 'UNVERIFIED',
+    note TEXT,
+    topic TEXT,
+    verified_at TEXT,
+    reviewer_decision TEXT,
+    reviewer_note TEXT,
+    reviewed_at TEXT,
+    created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_claims_paper ON paper_claims(paper_id);
+
 CREATE TABLE IF NOT EXISTS application_settings (
     key TEXT PRIMARY KEY,
     value TEXT,
     updated_at TEXT
 );
+
+-- ===== Publication Studio =====
+CREATE TABLE IF NOT EXISTS publications (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    paper_id INTEGER NOT NULL,
+    theme TEXT NOT NULL,
+    version INTEGER DEFAULT 1,
+    status TEXT DEFAULT 'draft',
+    title TEXT,
+    subtitle TEXT,
+    author TEXT,
+    meta_json TEXT,
+    doc_json TEXT,
+    design_json TEXT,
+    layout_json TEXT,
+    quality_json TEXT,
+    agents_json TEXT,
+    files_json TEXT,
+    created_at TEXT NOT NULL,
+    updated_at TEXT,
+    approved_at TEXT,
+    approved_by TEXT,
+    review_note TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_pub_paper ON publications(paper_id);
+
+CREATE TABLE IF NOT EXISTS design_cache (
+    key TEXT PRIMARY KEY,
+    payload TEXT,
+    updated_at TEXT
+);
+
+-- ===== Deep Research Intelligence Engine =====
+CREATE TABLE IF NOT EXISTS research_projects (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    topic TEXT NOT NULL,
+    question TEXT,
+    mode TEXT DEFAULT 'deep',
+    geography TEXT,
+    period TEXT,
+    depth TEXT DEFAULT 'standard',
+    status TEXT DEFAULT 'draft',
+    quality_json TEXT,
+    paper_id INTEGER,
+    publication_id INTEGER,
+    created_at TEXT NOT NULL,
+    updated_at TEXT
+);
+
+CREATE TABLE IF NOT EXISTS research_stages (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    project_id INTEGER NOT NULL,
+    step INTEGER NOT NULL,
+    name TEXT NOT NULL,
+    status TEXT DEFAULT 'pending',
+    method TEXT,
+    payload TEXT,
+    error TEXT,
+    started_at TEXT,
+    finished_at TEXT,
+    UNIQUE (project_id, step)
+);
+CREATE INDEX IF NOT EXISTS idx_stages_project ON research_stages(project_id, step);
+
+CREATE TABLE IF NOT EXISTS research_evidence (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    project_id INTEGER NOT NULL,
+    claim TEXT NOT NULL,
+    claim_type TEXT,
+    source TEXT,
+    source_url TEXT,
+    publication_date TEXT,
+    reference_period TEXT,
+    method TEXT,
+    section TEXT,
+    status TEXT,
+    created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_evidence_project ON research_evidence(project_id);
 """
 
 
