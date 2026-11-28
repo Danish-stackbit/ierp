@@ -25,6 +25,21 @@ LABEL_RE = re.compile(r"^\s*\[\s*(" + "|".join(re.escape(x) for x in LABELS) + r
 URL_RE = re.compile(r"https?://[^\s)\]\u201d\"'<>]+")
 NUMBER_RE = re.compile(r"(?<![\w.])[-+]?\d[\d.,]*\d|(?<![\w.])[-+]?\d(?![\w.])")
 
+# Nilai mentah API sering membawa belasan desimal (mis. 3.04141321556539). Untuk dokumen
+# terbit ditampilkan dua desimal; pembulatan dilakukan pada teks sumber sebelum diparse
+# sehingga pemeriksaan integritas angka membandingkan nilai yang sama di kedua sisi.
+LONG_DECIMAL_RE = re.compile(r"(?<![\w.])(-?\d+\.\d{4,})(?![\w.])")
+
+
+def _tidy_numbers(text: str) -> str:
+    def _round(match: re.Match) -> str:
+        try:
+            return f"{float(match.group(1)):.2f}"
+        except (TypeError, ValueError):
+            return match.group(1)
+
+    return LONG_DECIMAL_RE.sub(_round, text or "")
+
 THEME_NAMES = ("academic", "institutional", "editorial")
 
 
@@ -218,7 +233,7 @@ def split_sections(markdown: str) -> list[tuple[str, str, str]]:
     for idx, match in enumerate(matches):
         heading = match.group(1).strip().strip("*").strip()
         end = matches[idx + 1].start() if idx + 1 < len(matches) else len(text)
-        body = text[match.end():end].strip("\n")
+        body = _tidy_numbers(text[match.end():end].strip("\n"))
         number, title = _split_heading(heading)
         result.append((number, title, body))
     return result
@@ -432,7 +447,16 @@ def build_document(paper: dict, claims: list[dict] | None = None,
     if keyword_section:
         raw = re.sub(r"\s+", " ", keyword_section.text)
         raw = re.sub(r"^kata kunci[:\s]*", "", raw, flags=re.IGNORECASE)
-        meta.keywords = [k.strip(" .;") for k in re.split(r"[,;]", raw) if k.strip(" .;")]
+        cleaned = [k.strip(" .;") for k in re.split(r"[,;]", raw) if k.strip(" .;")]
+        unique: list[str] = []
+        seen_keywords: set[str] = set()
+        for keyword in cleaned:
+            key = keyword.casefold()
+            if key in seen_keywords:
+                continue
+            seen_keywords.add(key)
+            unique.append(keyword)
+        meta.keywords = unique
         hoisted.add(keyword_section.number)
 
     exec_section = _find("ringkasan eksekutif")
@@ -504,7 +528,33 @@ def build_document(paper: dict, claims: list[dict] | None = None,
         doc.executive_summary = _executive_summary(doc, claims or [])
     doc.warnings = [w for w in _json_list(paper.get("warnings"))]
     doc.tables = [b.table for b in _iter_blocks(doc) if b.kind == "table" and b.table]
+    _renumber_sections(doc, claims)
     return doc
+
+
+def _renumber_sections(doc: StructuredDocument, claims: list[dict] | None) -> None:
+    """Nomori ulang bagian tampil 1..n setelah bagian depan (abstrak, kata kunci,
+    pertanyaan riset) diangkat keluar dari daftar bagian.
+
+    Tanpa ini, nomor tampil melompat (4, 5, 7, …) karena nomor asli berasal dari
+    makalah sumber. Nomor pada klaim ikut dipetakan agar penempatan grafik tetap tepat;
+    isi teks dan nilai tidak disentuh.
+    """
+    mapping: dict[str, str] = {}
+    counter = 0
+    ordered = [*doc.sections, doc.limitations, doc.conclusion, *doc.appendices]
+    for section in ordered:
+        if section is None or not section.number:
+            continue
+        counter += 1
+        mapping[section.number] = str(counter)
+        section.number = str(counter)
+    if not mapping:
+        return
+    for claim in claims or []:
+        key = str(claim.get("section") or "").strip()
+        if key in mapping:
+            claim["section"] = mapping[key]
 
 
 def _position_after(sections: list[Section], number: str) -> int:
