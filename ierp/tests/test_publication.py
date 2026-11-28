@@ -164,11 +164,14 @@ def test_build_document_extracts_structure(db_path):
 def test_build_document_replaces_section_8_with_machine_table(db_path):
     paper_id = seed_paper(db_path)
     doc = build(db_path, paper_id)
-    section = next(s for s in doc.sections if s.number == "8")
+    # Nomor bagian dinormalkan 1..n saat desain, jadi bagian dicari lewat judul.
+    section = next(s for s in doc.sections if s.title.lower().startswith("tabel verifikasi"))
     table = section.blocks[0].table
     assert table["columns"][0] == "Indikator"
     assert len(table["rows"]) == 2
     assert len(table["columns"]) == 10
+    numbers = [s.number for s in doc.sections]
+    assert numbers == [str(i) for i in range(1, len(numbers) + 1)]
 
 
 def test_document_json_roundtrip(db_path):
